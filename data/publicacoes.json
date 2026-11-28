@@ -3693,6 +3693,29 @@
       "versao_editorial": 5,
       "container_id": "18137043568786157",
       "media_id": "17907581751362303"
+    },
+    {
+      "chave": "story-resposta:2026-11-28:vespera",
+      "formato": "story_resposta",
+      "status": "publicado",
+      "atualizado_em": "2026-11-28T20:37:58.088447+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": "vespera",
+      "interacao": "resposta_ao_story",
+      "dia": "2026-11-28",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": "2026-11-28T20:37:34.455116+00:00",
+      "duracao_segundos": null,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "container_id": "18137215450786157",
+      "media_id": "18206764315326637"
     }
   ]
 }
