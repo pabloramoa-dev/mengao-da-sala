@@ -3716,6 +3716,38 @@
       "versao_editorial": 5,
       "container_id": "18137215450786157",
       "media_id": "18206764315326637"
+    },
+    {
+      "chave": "pre:401841333",
+      "formato": "pre_jogo",
+      "status": "publicado",
+      "atualizado_em": "2026-11-29T01:42:03.447405+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": null,
+      "interacao": null,
+      "dia": "2026-11-28",
+      "palpite": [
+        2,
+        1
+      ],
+      "jogo_utc": "2026-11-29T19:00Z",
+      "jogo_id": "401841333",
+      "enquete": null,
+      "semana": null,
+      "coletado_em": "2026-11-29T01:39:43.257275+00:00",
+      "duracao_segundos": 16.2,
+      "midia": null,
+      "engajamento": {
+        "versao": 2,
+        "variante": 1,
+        "gancho": "Contra o Coritiba, eu iria pra cima desde o primeiro minuto. Meu palpite é vitória do Mengão.",
+        "acao": "compartilhar",
+        "cta": "Manda pra quem vai ver Flamengo e Coritiba contigo."
+      },
+      "versao_editorial": 5,
+      "container_id": "18137248771786157",
+      "media_id": "18005782226806393"
     }
   ]
 }
