@@ -3922,6 +3922,29 @@
       "container_id": "18137439751786157",
       "media_id": "18128657924295873",
       "minutos_desde_confirmacao": 2.7
+    },
+    {
+      "chave": "story-resposta:2026-11-30:resenha",
+      "formato": "story_resposta",
+      "status": "publicado",
+      "atualizado_em": "2026-11-30T22:03:03.230637+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": "resenha",
+      "interacao": "resposta_ao_story",
+      "dia": "2026-11-30",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": "2026-11-30T22:02:39.044613+00:00",
+      "duracao_segundos": null,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "container_id": "18137607406786157",
+      "media_id": "17947495986093898"
     }
   ]
 }
