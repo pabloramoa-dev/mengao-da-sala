@@ -1187,10 +1187,25 @@
         "comments": 0,
         "shares_per_1000_reached": 0.0
       }
+    },
+    {
+      "media_id": "18005782226806393",
+      "window": "72h",
+      "age_hours": 83.4,
+      "collected_at": "2026-12-02T13:06:04.620366+00:00",
+      "media_type": "VIDEO",
+      "metrics": {
+        "reach": 125,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
     }
   ],
   "status": "ok",
   "errors": [],
-  "updated_at": "2026-12-01T05:45:55.541918+00:00",
+  "updated_at": "2026-12-02T13:06:04.620366+00:00",
   "account": "mengaodasala"
 }
