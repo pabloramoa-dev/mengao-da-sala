@@ -3968,6 +3968,29 @@
       "versao_editorial": 5,
       "container_id": "18138301882786157",
       "media_id": "18109307743995615"
+    },
+    {
+      "chave": "card:2026-12-04",
+      "formato": "tabela_card",
+      "status": "publicado",
+      "atualizado_em": "2026-12-04T23:12:54.722543+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": null,
+      "interacao": null,
+      "dia": "2026-12-04",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": "2026-12-04T23:11:26.284786+00:00",
+      "duracao_segundos": 10.0,
+      "midia": "reel",
+      "engajamento": null,
+      "versao_editorial": 5,
+      "container_id": "18138361369786157",
+      "media_id": "18121744004050682"
     }
   ]
 }
