@@ -3945,6 +3945,29 @@
       "versao_editorial": 5,
       "container_id": "18137607406786157",
       "media_id": "17947495986093898"
+    },
+    {
+      "chave": "story-resposta:2026-12-04:estadio",
+      "formato": "story_resposta",
+      "status": "publicado",
+      "atualizado_em": "2026-12-04T16:04:44.949933+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": "estadio",
+      "interacao": "resposta_ao_story",
+      "dia": "2026-12-04",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": "2026-12-04T16:04:20.150783+00:00",
+      "duracao_segundos": null,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "container_id": "18138301882786157",
+      "media_id": "18109307743995615"
     }
   ]
 }
