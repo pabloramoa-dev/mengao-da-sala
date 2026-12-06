@@ -4037,6 +4037,29 @@
       "versao_editorial": 5,
       "container_id": "18138537043786157",
       "media_id": "18135689632744416"
+    },
+    {
+      "chave": "story-resposta:2026-12-06:memoria",
+      "formato": "story_resposta",
+      "status": "publicado",
+      "atualizado_em": "2026-12-06T19:09:50.948341+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": "memoria",
+      "interacao": "resposta_ao_story",
+      "dia": "2026-12-06",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": "2026-12-06T19:09:25.540836+00:00",
+      "duracao_segundos": null,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "container_id": "18138709582786157",
+      "media_id": "18126144557021471"
     }
   ]
 }
