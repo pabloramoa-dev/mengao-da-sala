@@ -34,6 +34,7 @@ def limpar(valor, limite):
 
 
 OPENROUTER_MODELO = "google/gemma-4-31b-it:free"
+OPENROUTER_RESERVA = "nvidia/nemotron-3-ultra-550b-a55b:free"
 CLOUDFLARE_MODELO = "@cf/qwen/qwen3.8-27b"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
@@ -86,7 +87,12 @@ def gerar(pauta):
     base = {campo: pauta.get(campo) for campo in ("titulo", "tema", "rumor", "veiculo_principal", "link_principal")}
     base["resumo"] = (pauta.get("resumo") or "")[:420]
     base["contexto"] = (pauta.get("contexto") or "")[:1600]
-    proposta = consultar("OpenRouter", OPENROUTER_URL, chave, OPENROUTER_MODELO, AUTOR, base, 220) or {}
+    modelo_autor = OPENROUTER_MODELO
+    proposta = consultar("OpenRouter", OPENROUTER_URL, chave, OPENROUTER_MODELO, AUTOR, base, 220)
+    if proposta is None:
+        modelo_autor = OPENROUTER_RESERVA
+        proposta = consultar("OpenRouter", OPENROUTER_URL, chave, OPENROUTER_RESERVA, AUTOR, base, 220)
+    proposta = proposta or {}
     opiniao = limpar(proposta.get("opiniao"), 200)
     pergunta = limpar(proposta.get("pergunta"), 115)
     if not opiniao or not pergunta.endswith("?") or pergunta.count("?") != 1:
@@ -97,5 +103,5 @@ def gerar(pauta):
     if resposta and resposta.get("aprovado") is True:
         print("Comentário escrito no OpenRouter e aprovado no Cloudflare Workers AI.")
         return dict(opiniao=opiniao, pergunta=pergunta,
-                    autor=f"OpenRouter/{OPENROUTER_MODELO}", revisor=f"Cloudflare/{CLOUDFLARE_MODELO}")
+                    autor=f"OpenRouter/{modelo_autor}", revisor=f"Cloudflare/{CLOUDFLARE_MODELO}")
     return None
