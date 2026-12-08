@@ -12,7 +12,9 @@ Inclua uma sacada engraçada de arquibancada, original, em português do Brasil.
 Zoe com a situação, com o próprio torcedor ou com uma metáfora de futebol.
 Evite bordões genéricos, insultos, apelidos depreciativos, acusações e ataques pessoais.
 Fale em tom de opinião. Não copie a reportagem nem invente fatos, números, falas,
-intenções ou nomes. Se a informação é rumor, formule tudo no condicional.
+intenções ou nomes. Não cite quantidade de títulos (bi, tri, tetra...), placares,
+datas, anos, posições, vagas, premiações ou regras de competição que não estejam no
+material da pauta. Se a informação é rumor, formule tudo no condicional.
 Termine com uma pergunta específica que admita discordância da torcida.
 Devolva {"opiniao":"uma ou duas frases, até 200 caracteres","pergunta":"uma frase, até 115 caracteres"}."""
 
@@ -21,6 +23,10 @@ Aprove só se ambas forem específicas sobre a pauta, a reação tiver uma conse
 ou dilema inteligente e humor leve, e a pergunta abrir espaço real para discordar.
 Rejeite fatos, acusações, números e nomes sem fonte, rumor tratado como certeza,
 ofensas, ironia contra pessoas e texto copiado. Opinião clara e hipótese são permitidas.
+Confira cada dado concreto contra o material da pauta e reprove se a reação ou a pergunta
+trouxer número, ano, placar, posição, vaga, premiação, regra de competição ou contagem
+de títulos (bi, tri, tetra, penta, hexa...) que não esteja escrito no material, ou que
+esteja errado. Na dúvida sobre qualquer dado, reprove.
 Devolva apenas {"aprovado":true} ou {"aprovado":false}."""
 
 
@@ -31,6 +37,15 @@ def limpar(valor, limite):
     if 10 <= len(texto) <= limite and not re.search(r"https?://|<[^>]+>|@", texto) and not PROIBIDO.search(texto):
         return texto
     return ""
+
+
+DADO = re.compile(r"\d+(?:[.,]\d+)*|\b(?:bi|tri|tetra|penta|hexa|hepta|octa)(?:campe[aã]o|campe[aã]s)?\b", re.I)
+
+
+def dados_novos(texto, base):
+    """Números e contagens de títulos que não aparecem no material da pauta."""
+    material = json.dumps(base, ensure_ascii=False).lower()
+    return [d for d in DADO.findall(texto) if d.lower() not in material]
 
 
 OPENROUTER_MODELO = "google/gemma-4-31b-it:free"
@@ -98,6 +113,10 @@ def gerar(pauta):
     pergunta = limpar(proposta.get("pergunta"), 115)
     if not opiniao or not pergunta.endswith("?") or pergunta.count("?") != 1:
         return None
+    inventados = dados_novos(f"{opiniao} {pergunta}", base)
+    if inventados:
+        print(f"IA editorial: comentário recusado por dados fora da pauta ({', '.join(inventados)}).")
+        return None
     url_revisao = f"https://api.cloudflare.com/client/v4/accounts/{conta}/ai/v1/chat/completions"
     resposta = consultar("Cloudflare", url_revisao, token, CLOUDFLARE_MODELO, REVISOR,
                          dict(base, opiniao=opiniao, pergunta=pergunta), 3000)
@@ -105,4 +124,6 @@ def gerar(pauta):
         print("Comentário escrito no OpenRouter e aprovado no Cloudflare Workers AI.")
         return dict(opiniao=opiniao, pergunta=pergunta,
                     autor=f"OpenRouter/{modelo_autor}", revisor=f"Cloudflare/{CLOUDFLARE_MODELO}")
+    if resposta:
+        print("IA editorial: revisor reprovou o comentário; usando comentário de reserva.")
     return None
