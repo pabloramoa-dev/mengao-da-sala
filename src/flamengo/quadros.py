@@ -122,6 +122,8 @@ def eu_avisei(jogo, registros):
 
 def dirigir(pauta):
     p = deepcopy(pauta)
+    if p['formato'] == 'noticia_mengao':
+        return p
     curto = p['formato'] in {'primo_rival','o_sofa_nao_aguenta','eu_avisei'}
     p['duracao_alvo'] = [25,42] if p['formato'] == 'primo_rival' else [12,20] if curto else [35,50] if p['formato'] == 'voce_sabia' else [20,35]
     if p['formato'] == 'pre_jogo': p['duracao_alvo'] = [0, 30]

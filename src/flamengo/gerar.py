@@ -118,7 +118,9 @@ def gerar_v3(pauta: dict, destino: Path, trab: Path, snapshot: dict) -> Path:
     """Motor padrão v3: personagens em rig SVG animados direto no HyperFrames/GSAP."""
     from src.flamengo.render import voz_dupla, hyperframes_v3
     destino.parent.mkdir(parents=True, exist_ok=True)
-    audio = voz_dupla.narrar(pauta["batidas"], trab, RAIZ)
+    vozes = voz_dupla.VOZES_NOTICIAS if pauta["formato"] == "noticia_mengao" else None
+    opcoes = {"vozes": vozes} if vozes else {}
+    audio = voz_dupla.narrar(pauta["batidas"], trab, RAIZ, **opcoes)
     conteudo = dict(pauta, segs=audio["segs"])
     (trab / "conteudo.json").write_text(json.dumps(conteudo, ensure_ascii=False), encoding="utf-8")
     meta = hyperframes_v3.renderizar(conteudo, audio, destino, trab, RAIZ)
@@ -132,7 +134,7 @@ def gerar_v3(pauta: dict, destino: Path, trab: Path, snapshot: dict) -> Path:
     destino.with_suffix(".txt").write_text(pauta.get("legenda_post") or legenda_post(pauta, snapshot), encoding="utf-8")
     destino.with_suffix(".json").write_text(json.dumps({
         **pauta, **meta, "motor_voz": audio["motor_voz"], "camada_personagens": "rig-svg-v3",
-        "vozes": voz_dupla.VOZES, "falas": [b["fala"] for b in pauta["batidas"]], "publicado": False,
+        "vozes": vozes or voz_dupla.VOZES, "falas": [b["fala"] for b in pauta["batidas"]], "publicado": False,
     }, ensure_ascii=False, indent=2), encoding="utf-8")
     from tools.channel_ops import record_render
     record_render(destino, pauta, RAIZ)

@@ -1,15 +1,124 @@
-name: Vídeo diário — calendário Gil e Cida
+name: Giro do Mengão
 on:
+  schedule:
+    - cron: '0 11 * * *'
+    - cron: '0 21 * * *'
   workflow_dispatch:
     inputs:
+      slot:
+        description: Edição no horário de Brasília
+        type: choice
+        options: ['8', '18']
+        default: '8'
       ensaio:
+        description: Gerar sem publicar
         type: boolean
         default: true
 permissions:
   contents: write
+concurrency:
+  group: video-pos-jogo
+  cancel-in-progress: false
+env:
+  HYPERFRAMES_NO_TELEMETRY: '1'
 jobs:
-  cobertura:
-    uses: ./.github/workflows/cobertura.yml
-    with:
-      ensaio: ${{ inputs.ensaio }}
-    secrets: inherit
+  giro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reconciliar recibos inconclusivos
+        if: vars.PUBLICAR == 'true' && (github.event_name == 'schedule' || inputs.ensaio == false)
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          EXPECTED_IG_USERNAME: mengaodasala
+        run: python -m src.flamengo.reconciliar
+      - name: Escolher a notícia e montar o roteiro
+        id: pauta
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          EVENTO: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+          SLOT_MANUAL: ${{ inputs.slot }}
+        run: |
+          if [ "$EVENTO" = schedule ]; then
+            case "$CRON" in
+              '0 11 * * *') slot=8 ;;
+              '0 21 * * *') slot=18 ;;
+              *) exit 1 ;;
+            esac
+            hora=$(TZ=America/Sao_Paulo date +%-H)
+            if [ "$hora" -lt "$slot" ] || [ "$hora" -ge "$((slot + 5))" ]; then
+              echo '::warning::Edição fora da janela de publicação.'
+              exit 0
+            fi
+          else
+            slot="$SLOT_MANUAL"
+          fi
+          dia=$(TZ=America/Sao_Paulo date +%F)
+          echo "dia=$dia" >> "$GITHUB_OUTPUT"
+          status=0
+          python -m src.flamengo.redacao --slot "$slot" --dia "$dia" --out data/pauta_giro.json || status=$?
+          if [ "$status" -eq 3 ]; then
+            echo 'Edição sem nova publicação. Consulte a seleção de pauta.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          [ "$status" -eq 0 ] || exit "$status"
+          echo 'tem=true' >> "$GITHUB_OUTPUT"
+      - name: Dependências
+        if: steps.pauta.outputs.tem == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng fonts-dejavu-core
+          python -m pip install -q kokoro-onnx soundfile numpy edge-tts pillow
+      - uses: ./.github/actions/setup-hyperframes
+        if: steps.pauta.outputs.tem == 'true'
+      - uses: actions/cache@v4
+        if: steps.pauta.outputs.tem == 'true'
+        with:
+          path: |
+            ~/.cache/flamengo_vozes
+            ~/.cache/flamengo_kokoro
+          key: flamengo-gil-cida-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: flamengo-gil-cida-${{ runner.os }}-
+      - name: Gerar e validar Reel e capa
+        if: steps.pauta.outputs.tem == 'true'
+        run: |
+          python -m src.flamengo.gerar --formato diario --pauta data/pauta_giro.json --out saida/conteudo.mp4
+          python -m src.flamengo.render.capa data/pauta_giro.json saida/capa.jpg
+      - uses: actions/upload-artifact@v4
+        if: steps.pauta.outputs.tem == 'true'
+        with:
+          name: giro-do-mengao-${{ github.run_id }}
+          path: |
+            saida/conteudo.*
+            saida/capa.jpg
+            data/pauta_giro.json
+          if-no-files-found: error
+          retention-days: 7
+      - name: Publicar no horário e confirmar recibo
+        if: steps.pauta.outputs.tem == 'true' && vars.PUBLICAR == 'true' && (github.event_name == 'schedule' || inputs.ensaio == false)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          EXPECTED_IG_USERNAME: mengaodasala
+        run: |
+          test "$(TZ=America/Sao_Paulo date +%F)" = "${{ steps.pauta.outputs.dia }}"
+          python -m src.flamengo.publicar --so-verificar
+          TAG="giro-${{ github.run_id }}-${{ github.run_attempt }}"
+          gh release create "$TAG" saida/conteudo.mp4 saida/capa.jpg --title "$TAG" --notes 'Mengão da Sala'
+          BASE="https://github.com/${{ github.repository }}/releases/download/$TAG"
+          python -m src.flamengo.publicar --video-url "$BASE/conteudo.mp4" --cover-url "$BASE/capa.jpg" --legenda saida/conteudo.txt
+      - name: Preservar recibos mesmo em falha
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/publicacoes.json
+          git diff --cached --quiet || git commit -m 'Registra publicação do Giro do Mengão'
+          git pull --rebase -q && git push

@@ -9,13 +9,13 @@ def defs():
     return _defs().replace('#A9DDFA','#e44357').replace('#6FB6E3','#a40e29')
 
 
-def gil(expr='neutra', gesto='repouso'):
+def gil(expr='neutra', gesto='repouso', nome='GIL'):
     q='rubro'
     corpo=f'''<path d="M-170,180 Q-130,130 -65,140 L65,140 Q140,140 170,180 L192,535 L-192,535Z" fill="#b80d29" stroke="{INK}" stroke-width="10"/>
     <path d="M-179,240 H179 M-185,325 H185 M-190,410 H190 M-190,490 H190" stroke="#171923" stroke-width="39"/>
     <path d="M-58,110 H58 V156 Q0,190 -58,156Z" fill="#a86c44" stroke="{INK}" stroke-width="8"/>
     <path d="M-65,146 Q0,205 65,146" fill="none" stroke="#ffcf65" stroke-width="9"/>
-    <text x="80" y="210" font-family="DejaVu Sans" font-size="26" font-weight="bold" fill="white">GIL</text>'''
+    <text x="80" y="210" font-family="DejaVu Sans" font-size="26" font-weight="bold" fill="white">{nome}</text>'''
     cab=f'''<ellipse cx="-153" cy="24" rx="30" ry="40" fill="#b97c52" stroke="{INK}" stroke-width="8"/>
     <ellipse cx="153" cy="24" rx="30" ry="40" fill="#b97c52" stroke="{INK}" stroke-width="8"/>
     <path d="M-152,-40 Q-158,-160 0,-174 Q158,-160 152,-40 L143,56 Q122,149 0,153 Q-122,149 -143,56Z" fill="url(#pele_j)" stroke="{INK}" stroke-width="11"/>
@@ -28,14 +28,14 @@ def gil(expr='neutra', gesto='repouso'):
     return f'<g id="{q}-rig">{_respira(q,corpo+_pivo(q,cab))}{braco(q,-1,gesto)}{braco(q,1,gesto)}</g>'
 
 
-def cida(expr='neutra', gesto='repouso'):
+def cida(expr='neutra', gesto='repouso', nome='DONA CIDA'):
     q='primo'
     corpo=f'''<path d="M-140,235 Q-145,179 -70,176 H70 Q145,179 140,235 L165,560 H-165Z" fill="#bd1535" stroke="{INK}" stroke-width="10"/>
     <path d="M-146,300 H146 M-153,390 H153 M-160,480 H160" stroke="#1a1923" stroke-width="35"/>
     <path d="M-38,119 H38 V190 Q0,212 -38,190Z" fill="#e2ae85" stroke="{INK}" stroke-width="7"/>
     <path d="M-62,177 Q0,270 62,177" fill="none" stroke="#ffd575" stroke-width="8"/>
     <circle cx="0" cy="238" r="12" fill="#ffd575"/>
-    <text x="-60" y="285" fill="white" font-family="DejaVu Sans" font-size="23" font-weight="bold">DONA CIDA</text>'''
+    <text x="-60" y="285" fill="white" font-family="DejaVu Sans" font-size="23" font-weight="bold">{nome}</text>'''
     cab=f'''<ellipse cx="0" cy="-195" rx="84" ry="68" fill="#b9b5bb" stroke="{INK}" stroke-width="10"/>
     <ellipse cx="0" cy="-27" rx="151" ry="186" fill="#b9b5bb" stroke="{INK}" stroke-width="10"/>
     <path d="M-120,-61 Q-126,-171 0,-179 Q126,-171 120,-61 L112,61 Q84,145 0,147 Q-84,145 -112,61Z" fill="url(#pele_p)" stroke="{INK}" stroke-width="9"/>
@@ -48,9 +48,19 @@ def cida(expr='neutra', gesto='repouso'):
     <ellipse cx="-119" cy="62" rx="10" ry="19" fill="none" stroke="#ffd575" stroke-width="7"/>
     <ellipse cx="119" cy="62" rx="10" ry="19" fill="none" stroke="#ffd575" stroke-width="7"/>
     {_boca_use(q,expr)}'''
+    if nome == "BIA":
+        cab = cab.replace("#b9b5bb", "#302329").replace("#d2cdd2", "#452f33")
     gesto='explicar' if gesto=='celular' else gesto
     arms=(braco(q,-1,gesto)+braco(q,1,gesto)).replace(celular(GEO[q]['braco'][1]+30),'').replace('url(#ceu)','url(#rubro)')
     return f'<g id="{q}-rig">{_respira(q,corpo+_pivo(q,cab))}{arms}</g>'
+
+def bira(expr, gesto):
+    return gil(expr, gesto, nome="BIRA")
+
+
+def bia(expr, gesto):
+    return cida(expr, gesto, nome="BIA")
+
 
 juninho=gil
 primo=cida

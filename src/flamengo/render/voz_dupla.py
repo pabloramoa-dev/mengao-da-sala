@@ -36,6 +36,10 @@ VOZES = {
     "primo": dict(motor="kokoro", voz_principal="pf_dora:0.80+bf_emma:0.20", voz="pt-BR-FranciscaNeural",
                   rate=-2, reserva="pt-BR-FranciscaNeural"),
 }
+VOZES_NOTICIAS = {
+    "rubro": dict(VOZES["rubro"], voz_principal="pm_alex"),
+    "primo": dict(VOZES["primo"], voz_principal="pf_dora"),
+}
 # humor -> (ajuste de velocidade em %, ajuste de tom em Hz)
 EMOCAO = {"euforico": (8, 6), "indignado": (5, 3), "tenso": (6, 2), "chocado": (3, 8),
           "rindo": (4, 4), "debochado": (-5, -3), "sofrendo": (-8, -5), "neutra": (0, 0)}
@@ -107,9 +111,10 @@ def _kokoro(texto, voz):
 
 
 def sintetizar_fala(quem: str, texto: str, voz_edge: str,
-                   rate: str, pitch: str) -> tuple[np.ndarray, str]:
+                   rate: str, pitch: str, *, vozes=None) -> tuple[np.ndarray, str]:
     """Sintetiza uma fala com motor principal do personagem e fallback específico."""
-    cfg = VOZES.get(quem, VOZES["rubro"])
+    vozes = vozes or VOZES
+    cfg = vozes.get(quem, vozes["rubro"])
     try:
         return _kokoro(texto, cfg["voz_principal"]), "kokoro"
     except Exception as exc:
@@ -142,7 +147,7 @@ def equalizar_fala(audio: np.ndarray, quem: str) -> np.ndarray:
     return saida
 
 
-def narrar(batidas: list[dict], trabalho: Path, raiz: Path, *, equalizar=False, pausa_troca=None) -> dict:
+def narrar(batidas: list[dict], trabalho: Path, raiz: Path, *, equalizar=False, pausa_troca=None, vozes=None) -> dict:
     """Mesma interface do voz.narrar(): narracao.wav, narracao_master.wav, segs, lip."""
     import soundfile as sf
     trabalho.mkdir(parents=True, exist_ok=True)
@@ -153,7 +158,8 @@ def narrar(batidas: list[dict], trabalho: Path, raiz: Path, *, equalizar=False, 
         falas.append((quem, voz, rate, pitch, b["fala"]))
     audios, motores = [], []
     for quem, voz_edge, rate, pitch, texto in falas:
-        audio, usado = sintetizar_fala(quem, texto, voz_edge, rate, pitch)
+        opcoes = {"vozes": vozes} if vozes else {}
+        audio, usado = sintetizar_fala(quem, texto, voz_edge, rate, pitch, **opcoes)
         audios.append(equalizar_fala(audio, quem) if equalizar else audio)
         motores.append(usado)
     motor = motores[0] if len(set(motores)) == 1 else "misto"

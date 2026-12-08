@@ -44,7 +44,7 @@ REACAO = {
     "sim": ("neutra", "repouso"),
 }
 INTENSOS = {"euforico", "indignado", "chocado"}
-SELOS = {"plantao_da_sala": "PLANTÃO DA SALA", "pos_jogo_v2": "PÓS-JOGO", "pos_jogo": "PÓS-JOGO",
+SELOS = {"noticia_mengao": "GIRO DO MENGÃO", "plantao_da_sala": "PLANTÃO DA SALA", "pos_jogo_v2": "PÓS-JOGO", "pos_jogo": "PÓS-JOGO",
          "palpite_cida": "PALPITE NO QUINTAL", "pre_jogo": "PRÉ-JOGO", "tabela_semanal": "TABELA DA SEMANA", "primo_rival": "DESAFIO DO PRIMO",
          "o_sofa_nao_aguenta": "RESENHA DO SOFÁ", "voce_sabia": "VOCÊ SABIA?", "conta_do_titulo": "CONTA DO TÍTULO",
          "contagem": "CONTAGEM REGRESSIVA", "zoeira_rival": "ZOEIRA DA SALA", "hoje_tem_mengao": "HOJE TEM MENGÃO",
@@ -232,7 +232,10 @@ def svg_cena(pauta: dict) -> str:
     luz = "" if exterior else f'<rect width="{WIDTH}" height="{HEIGHT}" fill="url(#tvluz)" pointer-events="none"/>'
     painel = quintal.moldura() if exterior else tv_moldura()
     atores = ""
-    for q, fn in (("primo", P.primo), ("rubro", P.juninho)):      # Juninho na frente
+    elenco = (("primo", P.bia), ("rubro", P.bira)) if pauta.get("formato") == "noticia_mengao" else (
+        ("primo", P.primo), ("rubro", P.juninho)
+    )
+    for q, fn in elenco:
         x, y, k = POS[q]
         if pauta.get("solo"):
             x, y, k = 540, 820, .94

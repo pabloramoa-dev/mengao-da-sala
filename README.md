@@ -1,6 +1,12 @@
-# Programação atual: Gil e Dona Cida
+# Mengão da Sala · Giro do Mengão
 
-Desde 05/10/2026, consulte [operação Gil/Cida](docs/GIL_CIDA.md). Pré na véspera às 19h; palpite às 9h; pós no dia seguinte às 6h; card nos dias livres. Os quadros descritos abaixo são documentação histórica.
+Dois Reels diários no @mengaodasala, às **8h e às 18h (Brasília)**. Cada Reel cobre uma pauta. Bia apresenta a notícia com atribuição à fonte e Bira abre o debate com uma pergunta sobre o assunto. O encerramento pede um comentário e um compartilhamento.
+
+A redação consulta as fontes do Flamengo a cada edição, ordena por relevância e recência e exclui pautas já usadas nas últimas 72 horas. Entram notícias publicadas nas últimas 24 horas. Quando falta uma pauta elegível, a edição registra a ausência. Rumores são identificados no vídeo e na legenda.
+
+O workflow **Giro do Mengão** permite escolher uma edição e gerar um ensaio. A publicação segue a chave `PUBLICAR` e verifica a conta `mengaodasala` antes do envio. Os recibos são registrados por dia e edição.
+
+## Histórico dos formatos anteriores
 
 # Mengão da Sala — v3 (personagens animados + Plantão da Sala)
 

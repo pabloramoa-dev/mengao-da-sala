@@ -7,6 +7,8 @@ REGISTRO = Path('data/publicacoes.json')
 
 
 def chave(legenda, meta):
+    if meta.get('formato') == 'noticia_mengao':
+        return f"noticia-mengao:{meta['dia']}:{meta['slot']}"
     if meta.get('formato') == 'story_resposta':
         return 'story-resposta:' + str(meta['dia']) + ':' + str(meta['slot'])
     if meta.get('formato') == 'palpite_cida' and meta.get('jogo_id'):
@@ -47,6 +49,8 @@ def registrar(legenda, meta, status, **extra):
             'duracao_segundos':meta.get('duracao_segundos'), 'midia':meta.get('midia', antigo.get('midia')),
             'engajamento':meta.get('engajamento', antigo.get('engajamento')),
             'versao_editorial':meta.get('versao_editorial'), **extra}
+    if meta.get('noticia'):
+        item['noticia'] = meta['noticia']
     if meta.get('confirmado_em'):
         item.setdefault('confirmado_em', meta['confirmado_em'])
         if meta.get('apito_em'):

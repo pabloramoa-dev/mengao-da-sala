@@ -177,6 +177,7 @@ def coletar(cfg_path="config/fontes_noticias.json", horas=24, relatorio=None):
         em_alta = any(_norm(tr) in _norm(principal["titulo"]) for tr in trends if len(tr) > 3)
         nota = sum(max(i["peso"] for i in g["itens"] if i["veiculo"] == v) for v in veiculos) + 2 * len(veiculos) + (5 if em_alta else 0)
         pautas.append(dict(titulo=principal["titulo"], tema=tema, rumor=rumor, veiculos=veiculos,
+                           veiculo_principal=principal["veiculo"], link_principal=principal["link"],
                            links=[i["link"] for i in g["itens"]][:4], artigos=[dict(link=i["link"], veiculo=i["veiculo"], quando=i["quando"].isoformat()) for i in g["itens"]][:4], nota=nota, em_alta=em_alta,
                            quando=max((i["quando"] for i in g["itens"] if i["quando"]), default=agora).isoformat()))
     pautas = fundir_mesmo_assunto(pautas)

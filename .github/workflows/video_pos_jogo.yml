@@ -1,7 +1,5 @@
-name: Pós-jogo — calendário Gil e Cida
+name: Pós-jogo — edição manual de arquivo
 on:
-  schedule:
-    - cron: '*/10 * * * *'
   workflow_dispatch:
     inputs:
       ensaio:
