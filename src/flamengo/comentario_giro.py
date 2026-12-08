@@ -58,7 +58,7 @@ def consultar(provedor, url, token, modelo, instrucao, dados, limite):
         ],
         "max_tokens": limite,
         "temperature": 0.2,
-        **({"reasoning": {"effort": "low", "exclude": True}} if provedor == "OpenRouter" else {}),
+        **({"reasoning": {"effort": "low", "exclude": True}} if provedor == "OpenRouter" else {"reasoning_effort": "low"}),
     }).encode()
     req = Request(url, data=corpo, headers={
         "Authorization": f"Bearer {token}", "Content-Type": "application/json",
@@ -100,7 +100,7 @@ def gerar(pauta):
         return None
     url_revisao = f"https://api.cloudflare.com/client/v4/accounts/{conta}/ai/v1/chat/completions"
     resposta = consultar("Cloudflare", url_revisao, token, CLOUDFLARE_MODELO, REVISOR,
-                         dict(base, opiniao=opiniao, pergunta=pergunta), 512)
+                         dict(base, opiniao=opiniao, pergunta=pergunta), 3000)
     if resposta and resposta.get("aprovado") is True:
         print("Comentário escrito no OpenRouter e aprovado no Cloudflare Workers AI.")
         return dict(opiniao=opiniao, pergunta=pergunta,
