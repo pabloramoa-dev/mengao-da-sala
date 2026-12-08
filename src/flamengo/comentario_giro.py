@@ -33,8 +33,8 @@ def limpar(valor, limite):
     return ""
 
 
-OPENROUTER_MODELO = "meta-llama/llama-3.3-70b-instruct:free"
-CLOUDFLARE_MODELO = "@cf/qwen/qwen3-30b-a3b-fp8"
+OPENROUTER_MODELO = "google/gemma-4-31b-it:free"
+CLOUDFLARE_MODELO = "@cf/qwen/qwen3.8-27b"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 
