@@ -10,7 +10,7 @@ O workflow **Giro do Mengão** permite escolher uma edição e gerar um ensaio. 
 
 O catálogo em [config/fontes_giro.json](config/fontes_giro.json) reúne 23 sites oficiais e veículos, três canais de YouTube e 20 perfis do X. A coleta usa Crawl4AI com Chromium e robots.txt, feedparser, metadados de publicação, RSS e ESPN. YouTube, Bluesky e X sinalizam repercussão de pautas já encontradas em fontes jornalísticas ou oficiais.
 
-O comentário de Bira é escrito e revisado por modelos distintos, com os mesmos provedores do O Dia na Política. O roteiro usa o comentário aprovado quando as chaves e as variáveis `GEMINI_FREE_TIER_CONFIRMED` e/ou `GROQ_FREE_TIER_CONFIRMED` habilitam dois modelos. O comentário editorial de reserva entra quando não há revisão aprovada. O nome dos dois modelos fica no JSON do Reel.
+O comentário de Bira é escrito no OpenRouter pelo Llama 3.3 70B na variante `:free` e revisado no Cloudflare Workers AI pelo Qwen3 30B. O Giro usa os secrets `OPENROUTER_API_KEY` e `CLOUDFLARE_AI_API_TOKEN`, o ID `CLOUDFLARE_ACCOUNT_ID` e a variável `CLOUDFLARE_AI_FREE_CONFIRMED=true` para uma conta no Workers Free. O JSON do Reel registra os dois modelos quando o comentário passa na revisão. Sem as duas integrações disponíveis ou sem aprovação, entra o comentário de reserva. O workflow de validação informa se a configuração está presente sem exibir valores.
 
 A consulta oficial ao X usa `X_BEARER_TOKEN` e requer `X_COLETA_AUTORIZADA=true`. A integração fica inativa sem essas configurações.
 
