@@ -1,0 +1,56 @@
+{
+  "oficiais": {
+    "Flamengo": "https://www.flamengo.com.br/noticias/futebol",
+    "CBF": "https://www.cbf.com.br/futebol-brasileiro/noticias",
+    "CONMEBOL": "https://www.conmebol.com/pt-br/noticias/",
+    "FERJ": "https://www.fferj.com.br/",
+    "FIFA": "https://www.fifa.com/pt/tournaments",
+    "Maracanã": "https://www.maracana.com/"
+  },
+  "imprensa": {
+    "ge": "https://ge.globo.com/futebol/times/flamengo/",
+    "ESPN": "https://www.espn.com.br/futebol/time/_/id/819/flamengo",
+    "UOL Esporte": "https://www.uol.com.br/esporte/futebol/times/flamengo/",
+    "Lance!": "https://www.lance.com.br/flamengo",
+    "Coluna do Fla": "https://colunadofla.com/",
+    "Mundo Bola Flamengo": "https://fla.mundobola.com/",
+    "Gazeta Esportiva": "https://www.gazetaesportiva.com/times/flamengo/",
+    "GOAL Brasil": "https://www.goal.com/br",
+    "CNN Esportes": "https://www.cnnbrasil.com.br/tudo-sobre/flamengo/",
+    "Terra Esportes": "https://www.terra.com.br/esportes/flamengo/",
+    "Itatiaia": "https://www.itatiaia.com.br/esportes/futebol/flamengo/",
+    "O Dia": "https://odia.ig.com.br/esporte/flamengo/",
+    "Extra": "https://extra.globo.com/esporte/flamengo/",
+    "O Globo": "https://oglobo.globo.com/esportes/futebol/flamengo/",
+    "Jogada10": "https://jogada10.com.br/categoria/flamengo/",
+    "Placar": "https://placar.com.br/",
+    "Bolavip Brasil": "https://br.bolavip.com/flamengo"
+  },
+  "youtube": {
+    "Flamengo TV": "UCOa-WaNwQaoyFHLCDk7qKIw",
+    "Coluna do Fla": "UCOH0UtunvcOtBYvmHfHK3Nw",
+    "Coluna do Fla TV": "UCDEB-RQLpOCfXoxAohxGuug"
+  },
+  "x": [
+    "Flamengo",
+    "flamengo_en",
+    "flamengo_es",
+    "ColunadoFla",
+    "venecasagrande",
+    "simpraisa",
+    "bellexcosta",
+    "marilia_nery",
+    "PapaRubroNegro",
+    "flazoeiro_",
+    "raflamello81",
+    "joaodoresenha",
+    "TozzaFla",
+    "sitejornaldofla",
+    "RMPoficial",
+    "geglobo",
+    "ESPNBrasil",
+    "lancenet",
+    "CBF_Futebol",
+    "LibertadoresBR"
+  ]
+}

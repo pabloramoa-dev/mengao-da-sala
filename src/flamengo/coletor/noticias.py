@@ -149,7 +149,7 @@ def classificar(titulo: str) -> tuple[str, bool]:
     return tema, any(r in t for r in RUMOR)
 
 
-def coletar(cfg_path="config/fontes_noticias.json", horas=24, relatorio=None):
+def coletar(cfg_path="config/fontes_noticias.json", horas=24, relatorio=None, extras=()):
     cfg = json.loads(Path(cfg_path).read_text(encoding="utf-8"))
     agora = datetime.now(timezone.utc)
     corte = agora - timedelta(hours=horas)
@@ -169,6 +169,7 @@ def coletar(cfg_path="config/fontes_noticias.json", horas=24, relatorio=None):
             saude.append(dict(id=f["id"], ok=True, itens=len(itens), do_fla=len(fla), ms=int((time.time()-t0)*1000)))
         except Exception as e:
             saude.append(dict(id=f["id"], ok=False, erro=f"{type(e).__name__}: {e}"[:160]))
+    todos.extend(i for i in extras if eh_do_flamengo(i, cfg) and corte <= i["quando"] <= agora)
     pautas = []
     for g in agrupar(todos):
         principal = max(g["itens"], key=lambda i: (i["peso"], len(i["titulo"])))
@@ -178,6 +179,7 @@ def coletar(cfg_path="config/fontes_noticias.json", horas=24, relatorio=None):
         nota = sum(max(i["peso"] for i in g["itens"] if i["veiculo"] == v) for v in veiculos) + 2 * len(veiculos) + (5 if em_alta else 0)
         pautas.append(dict(titulo=principal["titulo"], tema=tema, rumor=rumor, veiculos=veiculos,
                            veiculo_principal=principal["veiculo"], link_principal=principal["link"],
+                           resumo=principal["resumo"], contexto=principal.get("contexto", ""),
                            links=[i["link"] for i in g["itens"]][:4], artigos=[dict(link=i["link"], veiculo=i["veiculo"], quando=i["quando"].isoformat()) for i in g["itens"]][:4], nota=nota, em_alta=em_alta,
                            quando=max((i["quando"] for i in g["itens"] if i["quando"]), default=agora).isoformat()))
     pautas = fundir_mesmo_assunto(pautas)

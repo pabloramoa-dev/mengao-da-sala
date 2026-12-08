@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
-from src.flamengo import estado, plantao
+from src.flamengo import comentario_giro, estado
 from src.flamengo.coletor import noticias
 from src.flamengo.roteiro import batida
 
@@ -21,13 +21,13 @@ DEBATES = {
     "geral": "Isso muda sua expectativa para o Mengão? Por quê?",
 }
 OPINIOES = {
-    "dm": "Eu não arriscaria a saúde de ninguém por um jogo.",
-    "mercado": "Eu só fecharia negócio se resolvesse uma carência do elenco.",
-    "jogo": "Pra mim, o Mengão tem que tomar a iniciativa.",
-    "tecnico": "Eu cobraria uma resposta dentro de campo antes de pedir troca.",
-    "bastidor": "Eu quero ver a diretoria explicar o que pesa nessa decisão.",
-    "torcida": "Pra mim, o clube precisa ouvir quem vai ao estádio.",
-    "geral": "Como torcedor, eu quero saber o que isso muda dentro de campo.",
+    "dm": "Eu pouparia. O departamento médico já tem trabalho demais pra virar setor de milagre.",
+    "mercado": "Eu olharia primeiro a posição carente. Minha lista de reforços fica enorme quando sou eu que não pago a conta.",
+    "jogo": "Eu quero o Mengão tomando a iniciativa. Já fico sentado demais no sofá pra ver o time fazer o mesmo.",
+    "tecnico": "Eu daria uma chance de resposta em campo. Se trocar de técnico resolvesse tudo, meu controle remoto já tinha três títulos.",
+    "bastidor": "Eu quero ouvir a diretoria. A torcida já tem teoria suficiente pra montar uma comissão técnica no grupo da família.",
+    "torcida": "Eu ouviria quem vai ao estádio. A torcida já faz o teste de resistência da voz toda rodada.",
+    "geral": "Eu quero saber o que muda em campo. Meu grupo de WhatsApp já distribuiu três taças antes de ler a matéria.",
 }
 ENVIO = "Comenta o que você faria e manda este vídeo praquele flamenguista que discorda de você!"
 
@@ -54,13 +54,15 @@ def pautas_ineditas(pautas, recibos, agora):
         yield pauta
 
 
-def montar(pauta, dia, slot, texto=None):
+def montar(pauta, dia, slot, comentario=None):
     titulo = pauta["titulo"].rstrip(".!?")
     fonte = pauta["veiculo_principal"]
     rumor = bool(pauta["rumor"])
-    fato = texto["fala"] if texto else titulo + "."
+    fato = titulo + "."
     pergunta = DEBATES.get(pauta["tema"], DEBATES["geral"])
     opiniao = OPINIOES.get(pauta["tema"], OPINIOES["geral"])
+    if comentario:
+        opiniao, pergunta = comentario["opiniao"], comentario["pergunta"]
     abertura = "Atenção, Nação. Por enquanto, isso é rumor." if rumor else "Olha o que saiu sobre o Mengão."
     batidas = [
         batida(f"{abertura} Segundo {fonte}, {fato}", tipo="noticia",
@@ -77,6 +79,8 @@ def montar(pauta, dia, slot, texto=None):
         "formato": "noticia_mengao", "humor": "neutra", "versao_editorial": 5,
         "dia": dia.isoformat(), "slot": slot, "capa": capa, "batidas": batidas,
         "noticia": {"titulo": pauta["titulo"], "links": sorted(set(filter(None, [pauta["link_principal"], *pauta["links"]])))},
+        "comentario_ia": {k: comentario[k] for k in ("autor", "revisor")} if comentario else None,
+        "repercussao": pauta.get("repercussao", []),
         "legenda_post": (
             f"{pergunta} 🔴⚫\n\n{fato}\n"
             + ("Informação ainda sem confirmação.\n" if rumor else "")
@@ -110,8 +114,8 @@ def main():
     if pauta is None:
         print("Nenhuma notícia inédita com data e fonte elegíveis para a edição.")
         return 3
-    textos = plantao.reescrever([pauta])
-    roteiro = montar(pauta, local.date(), args.slot, textos[0][1] if textos else None)
+    comentario = comentario_giro.gerar(pauta)
+    roteiro = montar(pauta, local.date(), args.slot, comentario)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(roteiro, ensure_ascii=False, indent=2), encoding="utf-8")
     return 0

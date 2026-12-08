@@ -6,6 +6,14 @@ A redação consulta as fontes do Flamengo a cada edição, ordena por relevânc
 
 O workflow **Giro do Mengão** permite escolher uma edição e gerar um ensaio. A publicação segue a chave `PUBLICAR` e verifica a conta `mengaodasala` antes do envio. Os recibos são registrados por dia e edição.
 
+## Fontes e comentário editorial
+
+O catálogo em [config/fontes_giro.json](config/fontes_giro.json) reúne 23 sites oficiais e veículos, três canais de YouTube e 20 perfis do X. A coleta usa Crawl4AI com Chromium e robots.txt, feedparser, metadados de publicação, RSS e ESPN. YouTube, Bluesky e X sinalizam repercussão de pautas já encontradas em fontes jornalísticas ou oficiais.
+
+O comentário de Bira é escrito e revisado por modelos distintos, com os mesmos provedores do O Dia na Política. O roteiro usa o comentário aprovado quando as chaves e as variáveis `GEMINI_FREE_TIER_CONFIRMED` e/ou `GROQ_FREE_TIER_CONFIRMED` habilitam dois modelos. O comentário editorial de reserva entra quando não há revisão aprovada. O nome dos dois modelos fica no JSON do Reel.
+
+A consulta oficial ao X usa `X_BEARER_TOKEN` e requer `X_COLETA_AUTORIZADA=true`. A integração fica inativa sem essas configurações.
+
 ## Histórico dos formatos anteriores
 
 # Mengão da Sala — v3 (personagens animados + Plantão da Sala)
