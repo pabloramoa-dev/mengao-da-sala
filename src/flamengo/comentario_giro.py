@@ -58,23 +58,24 @@ def consultar(provedor, url, token, modelo, instrucao, dados, limite):
         ],
         "max_tokens": limite,
         "temperature": 0.2,
+        **({"reasoning": {"effort": "low", "exclude": True}} if provedor == "OpenRouter" else {}),
     }).encode()
     req = Request(url, data=corpo, headers={
         "Authorization": f"Bearer {token}", "Content-Type": "application/json",
         "User-Agent": "GiroDoMengao/1.0",
     })
     try:
-        with urlopen(req, timeout=30) as response:
+        with urlopen(req, timeout=60) as response:
             bruto = json.load(response)["choices"][0]["message"]["content"]
         bruto = re.sub(r"(?s)<think>.*?</think>", "", bruto).strip()
         if bruto.startswith("```"):
             bruto = re.sub(r"^```(?:json)?\s*|\s*```$", "", bruto)
         objeto = json.loads(bruto)
     except HTTPError as exc:
-        print(f"IA editorial: {provedor} respondeu HTTP {exc.code}.")
+        print(f"IA editorial: {provedor} respondeu HTTP {exc.code} ({modelo}).")
         return None
-    except (OSError, ValueError, KeyError, TypeError, IndexError, AttributeError):
-        print(f"IA editorial: {provedor} indisponível ou com resposta inválida.")
+    except (OSError, ValueError, KeyError, TypeError, IndexError, AttributeError) as exc:
+        print(f"IA editorial: {provedor} indisponível ou com resposta inválida ({modelo}: {type(exc).__name__}).")
         return None
     return objeto if isinstance(objeto, dict) else None
 
@@ -88,10 +89,10 @@ def gerar(pauta):
     base["resumo"] = (pauta.get("resumo") or "")[:420]
     base["contexto"] = (pauta.get("contexto") or "")[:1600]
     modelo_autor = OPENROUTER_MODELO
-    proposta = consultar("OpenRouter", OPENROUTER_URL, chave, OPENROUTER_MODELO, AUTOR, base, 220)
+    proposta = consultar("OpenRouter", OPENROUTER_URL, chave, OPENROUTER_MODELO, AUTOR, base, 900)
     if proposta is None:
         modelo_autor = OPENROUTER_RESERVA
-        proposta = consultar("OpenRouter", OPENROUTER_URL, chave, OPENROUTER_RESERVA, AUTOR, base, 220)
+        proposta = consultar("OpenRouter", OPENROUTER_URL, chave, OPENROUTER_RESERVA, AUTOR, base, 900)
     proposta = proposta or {}
     opiniao = limpar(proposta.get("opiniao"), 200)
     pergunta = limpar(proposta.get("pergunta"), 115)
