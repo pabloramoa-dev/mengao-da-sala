@@ -221,14 +221,13 @@ def montar(pares: list[tuple[dict, dict]], hoje) -> dict:
 
 
 def legenda(pauta: dict, hashtags: str) -> str:
-    linhas = ["PLANTÃO DA SALA 🔴⚫", ""]
+    linhas = ["Notícias do Flamengo: plantão da Sala 🔴⚫", ""]
     for k, n in enumerate(pauta["noticias"], 1):
         linhas.append(f"{k}. {n['fala']}")
         fontes = ", ".join(n["veiculos"][:4])
         linhas.append(f"   Fontes: {fontes}" + (" · rumor, ainda sem confirmação" if n["rumor"] else ""))
     linhas += ["", "Textos com palavras nossas a partir das manchetes dos veículos citados. Rumor é tratado como rumor.",
-               "", "Segue o @mengaodasala pra não perder nenhuma notícia do Mengão, ou manda pra um flamenguista amigo 🔴⚫",
-               "", hashtags]
+               "", "Segue o @mengaodasala pra não perder nenhuma notícia do Mengão, ou manda pra um flamenguista amigo 🔴⚫"]
     return "\n".join(linhas) + "\n"
 
 
