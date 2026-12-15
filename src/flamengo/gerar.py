@@ -194,7 +194,7 @@ HASHTAGS = "#Flamengo #Mengão #NaçãoRubroNegra #Brasileirão #CRF"
 def legenda_post(pauta: dict, snapshot: dict) -> str:
     """Legenda do post, montada só com o que está no roteiro (dado já checado)."""
     capa = pauta["capa"].replace("\n", " · ")
-    linhas = [f"{capa} 🔴⚫", ""]
+    linhas = [f"Flamengo: {capa} 🔴⚫", ""]
     for b in pauta["batidas"]:
         if b["tipo"] in ("placar", "nota", "mexida"):
             linhas.append(b["legenda"])
@@ -205,7 +205,6 @@ def legenda_post(pauta: dict, snapshot: dict) -> str:
         linhas.append(pergunta + " 👇")
     if cta:
         linhas.append(cta)
-    linhas += ["", HASHTAGS]
     return "\n".join(linhas) + "\n"
 
 
