@@ -344,7 +344,7 @@ def legenda_post(pauta: dict) -> str:
     if pauta.get("formato") == "plantao_da_sala":
         return plantao.legenda(pauta, HASHTAGS)
     capa = pauta["capa"].replace("\n", " · ")
-    linhas = [f"{capa} 🔴⚫", ""]
+    linhas = [f"Flamengo: {capa} 🔴⚫", ""]
     linhas += [b["legenda"] for b in pauta["batidas"] if b["tipo"] not in ("pergunta", "abre", "cta")]
     perg = next((b["legenda"] for b in pauta["batidas"] if b["tipo"] == "pergunta"), None)
     if perg:
@@ -354,7 +354,7 @@ def legenda_post(pauta: dict) -> str:
         f = pauta["comparacao_titulos"]
         linhas += ["", f"Resenha fictícia; comparação: {f['competicao']}, {f['periodo']}. Rival: {pauta['rival']}."]
         linhas += ["Fontes: " + url for url in pauta.get("fontes", [])]
-    linhas += ["", "Segue o @mengaodasala 🔴⚫", "", HASHTAGS]
+    linhas += ["", "Segue o @mengaodasala 🔴⚫"]
     return "\n".join(linhas) + "\n"
 
 
