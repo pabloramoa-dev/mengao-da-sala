@@ -4129,6 +4129,39 @@
       "versao_editorial": 5,
       "container_id": "18138918334786157",
       "media_id": "18133554125484102"
+    },
+    {
+      "chave": "noticia-mengao:2026-12-16:18",
+      "formato": "noticia_mengao",
+      "status": "publicado",
+      "atualizado_em": "2026-12-17T01:46:32.391668+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": 18,
+      "interacao": null,
+      "dia": "2026-12-16",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": null,
+      "duracao_segundos": 25.104999999999997,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "noticia": {
+        "titulo": "Vitor Roque recebe suspensão e desfalcará o Palmeiras contra o Flamengo na Supercopa | Goal.com Brasil",
+        "links": [
+          "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOWd0MHdVTkRGNUR6N2FXQVFpNzl6YW5qMjYwdjVPWFFWQld4X1l1bFhZakRtREZTSXNGdlBEamd4ZlpJUWQ4Mk92VUdFTTNlYW5seTdzeVg4Unphc2RoQ0NpZVdGMV9TMFRVci1ZbTZBUHZVV0xLTmdsb1BSRllwczJ0T1ZjU1FvR1MtM2NlRjNXdzhyLTZLTXNmeGhaZ2RSRV9BNGg3a21DSXFCVV9DaTN1QXZ0RVNUOWxud2hrbGR5UXBZbGpGVEpnbVFUV2plZTFqZNIB4wFBVV95cUxPZ0RiYjZ5SElFNi1nTnRIQUxfTmZzajU0T2VQRkkzN2J2MkxxNXVtampoa1B4aXo0Yng5WDdGNWlMN3pnZ2x6Y1dnaktNWEhtaks1OTJHQVVaTkZfbDZTTUpMQmJFQ3ZpTmxLYldHMmpZeHRhY3BTOXNIMVI0MDZ2aHFJeU1YbG1nTHVZeGpfRmhZV2JDOXV0REd0cVY5eWpvMWZ1OEgzSnlmRnFJRW5lc2RWc0VVR0FxODFfVkVRaXFqU1JpYTc1aDBOWGZ2NHBrMW9JanhKSkFjd1FQRFhWTGl6bw?oc=5",
+          "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnbmxMbXdHLUhneWp6M3JWMW9uOVRDMjB0LW9OSmQ0VlJfNy00MmRtOFFxLTE3Z3ByemlZV1ZldUc5VEkwZGlLbTZWOEFoMVJxeDZNVm1R?oc=5",
+          "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQW5aVlgxRTNnUW1GLVNicDZJMUhyVjZCWldjWDVrUF9PM045LW44OWZFaXlfSDZETFc4d29qREVqb1ozbkZvSUVGMW1abEZTRVd6MjRkaEZZQkdZY0JVX2htdEhXTzdoWHBkUnFEajNwc1EyYUZrMXRmazVmZGVGUDEzbXROM0txeXF6VnAwaHA4Q3dPczlMTV9rWDItc2FV0gGmAUFVX3lxTFBUVUZ0NjRMQ0h3NFdLSXhUd01BQ3ZiVER5c29vY0g0bHVnQUwtV3VpdURDT3hHV3pybEVDM180ckRCb3dXOTNIdGJkZ19NWHFORFNwNWh1bHYwOGJZbzE4SEp1ejJVR0UxMTU2Z0lyb2xsbmRLb3lwVkNjZHVKLTdUaHA2OXlFVDVJaU5HRnRLM05oaXBoemhKRVZrUVhjZWdHeGNBTEE?oc=5",
+          "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTEJGZ3NrY2VhaVpidmRQTXh6MU5yNnAzeF9JZXRMbWZJQ2EyeThsX3pWNnRkZncwLVVaanhjUlVZLUZyV0RxaXVvLXFmamhMQ0lYQjIxVmpzVlltdmJpbmpOVlhsVWkyczJhYU96a1B5S2FNNDlrNlJKSTdxckZTOTNhSVdyemRBNXpsVy05cUJRQ1VReEdQVGpIV3JTSkVzZWZfSktQVXZxRHktdHhQd3BNOWJsZWdydFNNWmY2N3dWX1k?oc=5",
+          "https://www.goal.com/br/not%C3%ADcias/vitor-roque-recebe-suspensao-desfalcara-palmeiras-contra-flamengo-supercopa/bltd1e92280551f10f5"
+        ]
+      },
+      "container_id": "18140783131786157",
+      "media_id": "18107501045361211"
     }
   ]
 }
