@@ -4162,6 +4162,41 @@
       },
       "container_id": "18140783131786157",
       "media_id": "18107501045361211"
+    },
+    {
+      "chave": "noticia-mengao:2026-12-17:18",
+      "formato": "noticia_mengao",
+      "status": "publicado",
+      "atualizado_em": "2026-12-18T00:11:11.871842+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": 18,
+      "interacao": null,
+      "dia": "2026-12-17",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": null,
+      "duracao_segundos": 30.471999999999998,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "noticia": {
+        "titulo": "Flamengo anuncia produção de filme para os cinemas com direção de José Padilha e roteiro de Antonio Tabet",
+        "links": [
+          "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcnhacFgydjcxaWJsS0h4ZzBGRnpQNEo5ejFYM3JEaTl3djNaYVZfVm9lRkl1Z1hrQ0l3OW5qYXdZRmQwZ2N2dEEyWEhCWHZ2cUNpS24wX0FUak5jQldWQkh3RUd2OFo0NlBHZHliN2NUWllOa21oQmE4UWNETnFQMmtqYXFKdTZXX2Y1OUZHS1FLWjRwalpEMXNJYnJjZEZQMzZUZDd1WnlMM0R5M1NVd3ZpWG1jNjY2dnBsbFZaemVRZzN0NUhZV2ZVTVRpOU5ucW9FcjVaU3UzdGJnOFdEX2hkN0NpWVRzZWtLZmwzYXI2OWUzMUVmeUJWaFDSAYsCQVVfeXFMTktpY3RVdHBuOXlMVjRSekFjODRLQUd1dDkxbkd3SXMwZTRHSUFHOGdQUGpRM3JlTkw0X0xNTGhVUndEdEF6VlNDNTFQYkVlYWFmVmhxQjc0SHRuVDB0Z25NTHRMRmNKVHFXdlVkRzRSWkpuRnFIWVlLYlJKSGt6TDlfWUNlRk1GcFdPZEVkVjNMc21JWTZDdGxaS2lIM3ZoeTNIcDR0X0N3VFIxcl9ZNXJVdDFwbml2MHhQZjJwbDJiNnQ2R1VobEszS3dEXzNjdTU1VjVxa2lTOENuUUg0QlBSUmxjRGI2RlJiQ1FGMnJma0R4MEt3YTRzT2N5cVBWOFRUSzVMeGt3ajhZ?oc=5",
+          "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNa3dQanhYTDBwRWNYR1Z2Q1dKOGNra2d1OWFKTEowR0VUTmxBWDJfTGF4TG40aWRLYmZHV0xidERJTDEzdkp1Z3p1Rm1IQmIwZEhOZEhfaWNseGJsVEl0M3l6eHlYMGJ4MWJONlN1ODZWd1NjREFjbGdkNjhobHVnUFZmMEJiMFZ2VmxuTnRqV09Gd3FZajM2SlctdEV5THgwR3Bla29STzJiZEx0RnJKMDFrbEpqM05vYXM4cDNsMWlDeWdyY196dGxXYU4yZnpGTWQzN2lIU3FpZ0hfekRHcnpOY0RwS3Q3NXZ4Mmo1X3dIOUJhSENCSWYtblBpeUHSAY4CQVVfeXFMTTlJaFgzaFc0ckVkMG9OanZ6UWR5Mnd2aGZ4TXZUcm84eHhCOGMxV19fZ19IZGg2WmxPWWJEc0hMVGFfdmUtSHBxTVllZmwtRU8wZnpucnNHcGdIYXhCaFY0eVFGckhDMkhIRnIwWUJtU0czMG5OTmROamw1WmtDaUZaS09ndmx3Q25GRVp1d01CNkpTMElOazNUTjJrTEZZZHVBVGg2d21PSG90Q1BCR1VpRFE3YVlKcF9CNTdzY3JPZmoyU0NuT3o5cVVNTE44VkxueG5qUW9VYURBR2I0MDNmX25xSUc3N1JWVWhWNDg0T1NMLXZRZllzcE5aTERtVmxkMlNPYjlaLTdVSGpR?oc=5",
+          "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV010QlQ1NDFlb1dfdU1zNUFfVEdmSFBpaFBPY0tKeVowamV0M05qRnR6V2t3VVBCa0FYZjR4dEJxbXZrNzcyeFNzUHpyOWRxeVhITm5hVEZzOEYzVnR2Smc3dE41OW51VnJvaEl3bDA2b1RUaHEwN0dpQ043VTY2cGFNMUs3dXNSdFhabUYtSjluZzA1NGh6RF9Ubm1oQkJPelVpSXZtZHhSNENLTlE?oc=5",
+          "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXZCSjNPU1FQaVgxOXVtemR6aGY4UmhqUl9oMWUyRlZEV3ZLR3FyZ21zZmtKZjFjVVpGR2ZGVkQ2YUdUYjBqVmNXN3VMRTVvVWpkd3RWdjhQRTRHbEowYnRQSWFMTkRnMzh3SWNRUDU0NVEtWWtBRVBMMmQ5empOZlJ5X2I1N0pZWjY5SUNIU3RtOGpCOWpISERPSUhnRHJqSi04V29iQzNIRmo4X2FPUg?oc=5",
+          "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd2dXWnN5MEpkYWVmcExyTGlFcERHUzhTZ1BONkV3b1ktZ1VHeC05Z1Rwb21lTTllSEpzODJTdzN5dEJzN3ZoS3VzTW5LTzFiVlVNSTN5UDI2TGdXbTRQUk0xVWM2dUlQWWlxejVXenR6WXRCVkM4ZzhkSG1fRzd4WTNoMVV4d19PSWwtQnZUSG1rNEdmVms1M205NDlUTjFvOGlLMzJ3ZDR4X18wWEN2NnRPNU0?oc=5",
+          "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUzU2TE9ka1hIc3pzdjRoYVk3RHltQ05VRnFheTFLdVlobjFDNFdpVHdNbmtZTFFtb2lUeWowMDFXTmtXdVBMRTJtM2ZiWDcybkFiWFF3Ui0tallqRGJqd1VxTmtpZDlrVXJMWWp3QU9TVmNOMjRLdlM2dVVveU5ZQ3dYVndhT3hXWDRtOTJPak5UN1hKLXJyUGtrN0J3bDZWTzlRakNsZ0xaY28yWHdxQjdneUZ0eXNnbDZXMHdCbExkb2l6?oc=5",
+          "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVGc2YXppUk5JdjBKZlF0UndvR2NONGNJcnZlRjFfRFFwRndPV1ZVendDdU1Ed3ZZcTd4ZElLZ3haMFhnZ2ExUHFRQzVuOUE1VW1HNlg4T0dhbGJYZVZwRGxjcnFJT2JUOVk2SHloZFhuZTRkZzRJRkVvb21SWUxiTEhiRnVkQkpyZDQzWEt1WWNnR2gxeThKLVBkSnUxcmhzR1lZQzBRMzRnM29VQVdseURoQmNpd2N1bnlPOFpQNkNKNVNQTFptcEx3?oc=5"
+        ]
+      },
+      "container_id": "18140952118786157",
+      "media_id": "18103242518434130"
     }
   ]
 }
