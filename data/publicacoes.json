@@ -4265,6 +4265,38 @@
       },
       "container_id": "18141275389786157",
       "media_id": "17876774391646058"
+    },
+    {
+      "chave": "noticia-mengao:2026-12-19:18",
+      "formato": "noticia_mengao",
+      "status": "publicado",
+      "atualizado_em": "2026-12-19T23:46:12.662737+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": 18,
+      "interacao": null,
+      "dia": "2026-12-19",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": null,
+      "duracao_segundos": 25.636999999999997,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "noticia": {
+        "titulo": "Vila Nova estreia na Série A contra o Flamengo em casa, e jogo deve ser em Brasília; veja tabela do Tigre no Brasileirão",
+        "links": [
+          "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWk9aaGtKcFBLdmhQVWZGYWI4UzJySG9yZkRMUVE3R0NVNGlaem5OcW4wQ0RDQ0NqdWpqVlVieTY5ZW5fVzRCcUloaXdBeEdCazh0UElOT3V5ME9UREdVUS01QlVVeVV1R2poaUh6cGN2MGlVOXJxV1RKU2lnNkgzTWVVTmdvV0ZJa3VLVzQwX3FTYUYxT043ZHJ2bDM1eHdUVzA4NGZ2QWFBVDFVa0NpR0hERlhocXNSS3lPR0JmbUEtNVZJMjh6U2c1RnNFTlhXYl9vQ3ZEY0JFcFhWQ1Jn?oc=5",
+          "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQODBOSFdQcWx2aFlmNUJwVHRIUDhhUWJhQ1BwMmNiWFl2bVlrYnlBQlZac09MMzlqLWtnRzZuTS1NZUVHU0xHUWl3X1RCVklackU0NzFlY2thLUlVbWtYQ0ItaDZJM0RFb21zd1ZqQ2dUMUFqQmM3T3hzYnAyVVliRzZTSTNza3Q4Z3gxZF92VVNTcmJyWGQzS0ViNWZ1ZW1tckZ1dFZkcm9wR2dsdWZwQmRMLWtES3d6dnU2SGJzYWszdVIxWTV6X21PV3ZjRUJMRDVOWndiOFd2U200eTI1aFNaOV9mN0EtOHk5RVNOQmlldw?oc=5",
+          "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU1NJY0xQVlhEMlZvRkM5c244eDhYd1owVFRhYmRNTXMxa1ZfYWJRMUxnaGtHa0I3V005QU1UWjVnQl82VzFhS1kwZkIwRVlod0NCTUZrMU81ZEh4LWlCZk5GSTVDbDhNUTRBbkNQajlUTUl0MWdsbGVScXROVjE5b2FqOTVDZV9jTjhXTjZxYThQSG1GbjZjZnhBX0djUWl6cXZ0VG0wUm1hWkVxUm5DTw?oc=5",
+          "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY0MwdWh5Ykl6MG1BTGZfOGF1UVc4cGZXeHFDRHN5cjNKUllIYl9tb2lVbXRReWZ0Ym5ELWQ3MDB2VDRYRkRBVjJuR2tuZkxhQ1dRQ0t2WVdTdGFSek45U3RlLW5zRTB4SGU3X0NIb0NZRnRaQzlCMmVUdkVndGxLSlM0LW11cnc2eXJiMTQwem5ZeXVpb3BDSi1PTFNUMk1WUUFRZFR4aGJKM21xUEd3aVh0cGc0dmFTUkdQMkhES0o1NE1leklBeExJRXU5VzjSAdcBQVVfeXFMTXJxRDlVdkwwWjhOcUdMNEFMV2xCRVhNLTM2TmY1X2I1RHZVaUtDQ3hMaVFCWnJwcW02bC04NnBZUHk5SVo3U2EweHlwblM2OUVURmI2SW5ZZGJBeTBIU3lFX21uUFRlSE16ZkRDZ1RwX2V2QnRvMVRva3d3NzRxOWlsWTlOWk1kQWllaDR4NkJxS0R1Tzk2dEIxWkpvRkxwY3NVejhWaXlIUVFtRXFqQ2U0YVpiS1pRckp4VzBsMWlBSU9zM0VSZm1CY2hLc2hXZkFOVS04QVk?oc=5"
+        ]
+      },
+      "container_id": "18141347479786157",
+      "media_id": "18236324137328769"
     }
   ]
 }
