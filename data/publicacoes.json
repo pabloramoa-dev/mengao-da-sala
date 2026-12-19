@@ -4232,6 +4232,39 @@
       },
       "container_id": "18141149419786157",
       "media_id": "18124282666977936"
+    },
+    {
+      "chave": "noticia-mengao:2026-12-19:8",
+      "formato": "noticia_mengao",
+      "status": "publicado",
+      "atualizado_em": "2026-12-19T15:46:16.117952+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": 8,
+      "interacao": null,
+      "dia": "2026-12-19",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": null,
+      "duracao_segundos": 27.003999999999998,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "noticia": {
+        "titulo": "Novo técnico do Flamengo, Joaquín Papa vai ao Ninho do Urubu conhecer CT e estrutura do clube; VEJA",
+        "links": [
+          "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jSVdnaEQ4N29Oc21vMWxkSXBXdzRUYnlLX1VVd3dXVlFFa0labHVzd3JoQ2VleG5kRWloUURET2lwUEhSWGxhVTJ2UDBQdk9OcWduS3J0bHpQZGc?oc=5",
+          "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSTFseFlQaWpyRGNKdENJUFdUNjZUUmtYdS1EWDBkRjQwaVBvd0pZT2JwM3FMQkh5ejBqTnMxVXRBcEdxOU5GekY5MEVsSTUwOFBPMWluSTZkeEFVTFRHX2RSS3NaU3VHcDZObDhGX2QxRVBNRGlJaS1ZZkQ5Uk5nUHNTZHRObWxNTFE?oc=5",
+          "https://news.google.com/rss/articles/CBMivwFBVV95cUxObEJ4MDRkbHBsZE1jeEZmUFVMLW9BZU5RaUVKcHlLNUFZcmFPTkFIWTNHalVzcTVoOGpldF9LSVJVYWFJRGtwRGZfZVBNdzRYc1piclVPUHFCNUhsZFBOMldmczRmSy04SEIwOTJoYzFTTmZoT2NJaThaS0pOM0hEVmtjOVg1XzdNLV9OOUdwSDctblpGQW1IUkVqTUxOZDBueTlmMTFNOTJhc0pBZDlfS0lQaGhrb3prcTVqZHBORdIBxwFBVV95cUxNaVIyWlZYd2d6cHhwemRfLTRTZnN0eVkzb25TRXNNTHJSWUkzc19qaGxJVVhNUHNYUU9TZ0dqYUlOYmVXZVZDS0JxUDZIcUJ3TlMtQ3U4RzNlaUhnc1FPTkFMRkVKT1BsbkZPSWdfcVZFUGdQYi1DRno5N3RRNVdhUW41QUlvdi0zSEFzZDBVWkYwRkMyeHhfMmFWbGF0bmZuOHdtZXhMVVRwMXkyQW1oX0EtWk9GMXFKeEg3QnBHVUxzVmlrZ09Z?oc=5",
+          "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYTd6c1g1eTVxRUFIaUlsVmRvT0V2RnJIUTloY1ByenB2ekZGLXktZm1GU0NSY2VZc01NWXl5aC1zbzVfNzFPT1d2MDltUkZFUU9kLWRUcWVyN0c4Q2l2NVZxdUJKbEhITnYyZTlGZU1uR3o0S2VmV2ZaTlFpNVhycjB5YUJoRlFwY1djcHJNU21QZXdUclhubG1HMVc4VHpUWkgtUk1Oc0tia1E0bXc3WFVCMS00S1A3RVZLOHNjTmN2WmRQUHfSAcsBQVVfeXFMTVhoME9ZeFQwYmJRR0gxRmVVODdST0VCZFd5cDZsczktQ2NzZVVXYVZYc2ExdExxdVhqbS1kN2Z3OWM0T1FJNVpoQ3g4elhaTnVkM2FMSmRCWVZ2REN4UW9GZWVsRFh2b1B5YzR4MGxuVldwcGdNWWRoNUlmVHFaNDdhWlpHSGpQZHJjT0UzV2xlcXQ1cG9jN0ZmLWhualZCV0s1MmZkRERpV3FiQ0N1akd4NVNQUXN1NFhMekJDQ3lQU2JRVGNSbVQ0QnM?oc=5",
+          "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVnV6X0RrZTZVbG9EOWgxS1JnWlBsSzNPUlAybTFiZlVaeTg1ZGhYaDRmZTAxMXRDZ092MERGWDN4UndiYV9vZUdjY3FtZmVNOHRaYlUzejB2dlJKdTVJVHllNmxUZGtNVVBzTWItQks2RVlLbno1T1M0U1E0NFpJN3lXcmtKSmFVYkJfY3VlMkFMVXJmVUpnZDJ4c281TWlEdnR2d3lHODNJVlc0eFJ3eWlITXYzQTRVRUFrdTdIMUsyaUdaUktWTzdnRlhwV00?oc=5"
+        ]
+      },
+      "container_id": "18141275389786157",
+      "media_id": "17876774391646058"
     }
   ]
 }
