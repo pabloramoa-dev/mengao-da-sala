@@ -4197,6 +4197,41 @@
       },
       "container_id": "18140952118786157",
       "media_id": "18103242518434130"
+    },
+    {
+      "chave": "noticia-mengao:2026-12-18:18",
+      "formato": "noticia_mengao",
+      "status": "publicado",
+      "atualizado_em": "2026-12-19T00:08:17.677894+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": 18,
+      "interacao": null,
+      "dia": "2026-12-18",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": null,
+      "duracao_segundos": 33.754,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "noticia": {
+        "titulo": "Joaquín Papa e Eduardo Barroca visitam CT e avançam no planejamento da temporada de 2027",
+        "links": [
+          "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdy1laUxQT3FHMFplLW9XQWNiTloyUjhOWG1UdTN0WjdBbEkzaklEdjY4QnN1UkwydFZka2VGQTRhSkN3ZkZMRGRsOEFaNmhYMnpfenNJWFlmUElhZGwtTi05djRZcmJBNjVZQlJEcm53WDctMFlmdkFhY192TVZYRkxfM1dXdGpZN0pNQmdsUnphQ3Z0V24tWFl3OE5FU2J6X2s2N0xPZ1h1V1JPR1k0RFNKaENRb2FZeGsxZnpLQmJrSFBTUTFwQWdZUV9CRHo5bFlN0gHiAUFVX3lxTE83cEhrckx3RnBBR05sMUxmelgzczBPMGt4UkJuWnVBOFBTc3N3X09IYzNpS3hXbUwtVDBvR2R6T3A3bHBEbE1fNjd2S2paR2NaQmZNQ0ZEaHptWnRJUF9nclB0YXZaR1RBeVdTbWFPV0JzcXBZZm85aHdWOE5SdDJGTUVYQzVDM2dLaTFudjZRTGpldG50VHNheENuVFp0NklnLXhVTmhDUjVFeklQQWcyTlNPTV9zc0pUQmpPMlVpbnVTS3BEQU5vMXNjc3lSVlVTdG9LTF9jT3BRaVNVbVhvY3c?oc=5",
+          "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaUVsMzZucUhMQV9YNkVfZFYyRHE1NkM5bGItQ2t0TVdNS3JWaGdjUkpKWU02NkJOd1RaWVdHejgycWJsZTdBd0JkeWU3TWhlOTFZbUZLRkFjM1dlWlpjSEtrLVpjdEFTNnBsc2RqS1NkMTZMQzI0Qk1CeWdicDUwSFhDRmNiQzV2U0hvYndBamQ0NFppeGxwWThfU2ljdnVLMFlhMzRURTJTbkRqMkJkQnhfZ0ZURHZYVzVzYUpBc1JIcXBCUF8yU2RYV1pHZk9fS21vcTRkQ0dkUQ?oc=5",
+          "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ2J5c1Vva1FjRWl4V0p5c093MTZaR2twRUNoUXNlb2xIXzIxcml2NG1BX2h1N3NFX3hJRVFOWnhGRDVpTmVkdmp2TzN2UVZ3TjZsQ2RJZmJYSkVFRDR4QzlxR0QwTFFTRXNORjFCZmUxX1U1NGFZYWluNlh6cTl0UWYtREVaSXZtQnF1djluQnVQUHZZb29rLVpvVG8yb2JYMjVpa0dDVjNNTzRVeGpLNFdJLXowNjc5LWtGbHQxVmVkc2VrLWVXYUtwOTlrTTN0VnIxRTZGNGpZSjdi?oc=5",
+          "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmR3RWJnNjRMQVVMdXRfVUJvaU1XT214MUtucXp3dHcydWZha0hDN2lrbUVqcXg0bkd3eUxDNjZ3YmlFWi10RmVENmFBbndUd2NGanVPaEpJUmJqamJBZWhNTzRFcHlQRXozbXZGMVpVOER0LXRsRFUxajVvakhWVk1KUU9YWWkwdW5uQzVfd0ZpeWc?oc=5",
+          "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbXRZYV8tQjQzdXh5VnpRMTl6M2l1b21FckxsYmlsV1FfU1RtY1JEVzZGdzBmSDliYVZfSEdLekxGakFidDE2SUtLSTJ4WXFOX0hkNDFnLVZlWW1GZ3RtU2djNEFjd1J6VG1ObkRxQzhQbGhOdFRFOFk0YXBzVm9ma2tVUjRVSHI1U2RCT0VaMnZ2R25fZGV3c1htSkNVVFp4NXdMbkc1LTlkY2o2bFBfcWJ3VEQ?oc=5",
+          "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWxqQW9OTnFsRUh5alU1LTViZWF5aTRieVhoQllIY21zb3FsdlNSbnR3VV9kU01ub3NqQWhEY1VOQmkzekI1dHQtUmZyWjd3ZjZFd1Q0WHRaZDRDTVU1b0dLa3dvQWRTb3BHNC1nbHZwaWljaFZkTFRDWHA2aVN6OTR4LTlUUDZpQnVXeFFBd1kxOVJ0dUhjZmU2N2RpUi05WFVJdFpWX3Zkeks3eEM4TEVYeU3SAboBQVVfeXFMTUNyUVE4T0x4MzJ0N3hIX2hKMTliMDlaNHM2d2ZEQldoa3NXMWV1WVEwd2FHVlYydGRqVHZ2bVNURUF1NFhmcnZNTjJYMkNFUkRoYlRzNEUwc2RNLUlxb3Ixc0VMMGpLak5La0tsM1N6NDdNZEJEMzQzZDJOYVU5aG14NDNJNVRvc2lDVWdBZ1JqYXo2UEJ1WTlJMTBBLWdqZjFHNXJfMlYtUkhRMXMwRjIxb1pEZ1ZCQnVn?oc=5",
+          "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWtIUC1Ca2dzZXBmSEc3LThtVFUtVVNySVBDMVVCN2oxWE9SbWFYdnhsT0JzU1lzcENVTlRkUUxCTG5Rc1paYkk1QkFOeFZPQUhWbGRPek51UzZnRVVYOG4wRWh4UlFCQnZfamhGUU9BLWJNazFFUUJ1VDd1Tm5WVUdwdGxnUGlCdXpXVHhZa2dLUDhuNzBabU5ZZjhqbXdfbGhBWmZoSTRfVVNBdTJScGYyVlFZMVlnUU5v?oc=5"
+        ]
+      },
+      "container_id": "18141149419786157",
+      "media_id": "18124282666977936"
     }
   ]
 }
