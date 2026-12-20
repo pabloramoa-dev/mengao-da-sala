@@ -4297,6 +4297,39 @@
       },
       "container_id": "18141347479786157",
       "media_id": "18236324137328769"
+    },
+    {
+      "chave": "noticia-mengao:2026-12-20:8",
+      "formato": "noticia_mengao",
+      "status": "publicado",
+      "atualizado_em": "2026-12-20T16:01:30.807827+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": 8,
+      "interacao": null,
+      "dia": "2026-12-20",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": null,
+      "duracao_segundos": 27.18,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "noticia": {
+        "titulo": "Grêmio tem interesse na contratação de Luiz Araújo, do Flamengo, que busca compensação por negócio; veja os bastidores",
+        "links": [
+          "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ3ptWTRBallWOWJYZFZQQUNGdlhFYW9sbUJ5UTJ0YzAzbmNZNmpyR2NRS3NrdTgySkFUcnNuRnNzNFp4cHUxQmNFUGFUN0FCclZWUkRqREpmMVp2Ml9TTXVUNE9KNkxmLVdfOWRTbkU5MndYVlNCRWd5QlNMVllWbVFPaGk5ZXBzV2Y1NkxWa1FWYXdhR01BbnJyRjZfTloxN1VETlBXLTVhUHVOOXBDd2tYV3lpMThkdUdoc0k2blVrSzlqLXhSZnQyV0JOOElzdWRPN29DdnRfTDZqcGJhenF0SHBaQQ?oc=5",
+          "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aSTF3MUhndjVfc0RmWlhWRHFFZVdmUVVfZGdBNFdlMldCZmtXUFB4UlhVTFYwemM3eGg2X0JKUE5FNzFPM0RMSzBZWTFsZm0tYlB1VGI0bTFkelhyb0ZvcFVBV3BBWFhUZ25DbllNaTcyN0hkaGNsM2piQmV2MzA?oc=5",
+          "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjV4WnVnUVVXd3I3MGRvYVgxeFIxcXY4OGNFZUVFZVdJS3NiMmJvRHlvN0lkNXYzVTM3SnllSWlEZkdTRnBSeXdPM2d6YmFXOGFwd0wtQmlmek9WY2NuM3hNWjNpbWJzdTZ3LUdSdzNwUWZxM0hFVk9jX04xa3hOYXdRS0tzUUFxTXVaanRJRWQ?oc=5",
+          "https://news.google.com/rss/articles/CBMingFBVV95cUxQLUcwNDRoSml3M2JWemJySU5PdTRXVEFIMWV1alVubklHRWktWWZWOHNqd1l5Qmp1TDVKZTFDczR2SUhfRGZMNVB0eU1xdnhCYTZTU0tQM0prQ0pnS01Bajk3Q01YS3ZieFpHWTI3dmpJWXQ5SEY5NE9GbDB1bWdidV9EODlCNmxZdmJvVzA4bzUxVEVSN3lvYU5ENTYxUQ?oc=5",
+          "https://www.espn.com.br/futebol/gremio/artigo/_/id/17658685/gremio-interesse-luiz-araujo-flamengo-negociacao"
+        ]
+      },
+      "container_id": "18141478891786157",
+      "media_id": "18000943494063654"
     }
   ]
 }
