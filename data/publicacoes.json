@@ -4330,6 +4330,38 @@
       },
       "container_id": "18141478891786157",
       "media_id": "18000943494063654"
+    },
+    {
+      "chave": "noticia-mengao:2026-12-20:18",
+      "formato": "noticia_mengao",
+      "status": "publicado",
+      "atualizado_em": "2026-12-21T00:23:15.797719+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": 18,
+      "interacao": null,
+      "dia": "2026-12-20",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": null,
+      "duracao_segundos": 25.459999999999997,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "noticia": {
+        "titulo": "Eduardo Barroca explica função no Flamengo, fala sobre integração com a base e projeta 2027",
+        "links": [
+          "https://jogada10.com.br/barroca-explica-nova-funcao-no-flamengo-trabalho-de-fortalecimento",
+          "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQmUzSGR0Vk9wMjVKTHFqMWh1d2ZqX3FyZ2pRM3VqbzdIMXhlWlpSaVRXaVFlSjMwQXlSbjJZUWY5azJCU2J4TTgwSW51dUtkLWtaNUJ4N2QyRU1zcnhsZUZ0NFFWam5DR05rS0NVaDRERURKRFRVMUJNc2VYUmI0X08xTnZYN3U1U1ZtT1lTOWQ3azlCNGlfc2VKbXV2Y3QzUGNqcEMzNndESFlvaGFpNHBrTFlWd2FRSTU4b0xiUlF5YTNucmo3b1pvSkJ6X0twX01aTy1PdUE3b3B0MXA1RFZTQlhfRVJ1VTZ3?oc=5",
+          "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CSUtia0xSWndoYndXRHU4Y3BBak83ZG51OVNnMEJSa2RqUU1yWFBRck5vQzRycUFGV3doWGl2blpQcUlNTmVKTk56R05nZE4xekdUblZB?oc=5",
+          "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTk9rVnYtMU9Pd3FQUlZtZ2VMSlg2dExMZ2F6bmZBMHl0Mkc1WjhEMzRUSVNmYktHUGNkZThjV2dnSmxGa0szMUFyYWVlWXBpSWp0ZHpZa3l4SU1NUE1yYzhqNVVQWVdHLWd0RVVSMGQ5X19qNDFzUmxyMVZ5R29STzB4SGFneWpCOUVCZGNSaEcxYl9ZVFNjWG1FaTViZ2dEWk9IUHNKNnUxT0RxY0FZTnBfVFhlaHA2TWRENWRCcTBoNWhSMDRZ?oc=5"
+        ]
+      },
+      "container_id": "18141536971786157",
+      "media_id": "17924866515464426"
     }
   ]
 }
