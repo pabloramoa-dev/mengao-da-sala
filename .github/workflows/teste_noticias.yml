@@ -14,5 +14,6 @@ jobs:
         run: python -m src.flamengo.coletor.noticias data/noticias_hoje.json
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 3
           name: noticias-do-dia
           path: data/noticias_hoje.json

@@ -40,5 +40,6 @@ jobs:
             --title "Teste de vozes ${{ github.run_number }}" --notes "Mesmo dialogo em cada motor de voz" --prerelease
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 3
           name: teste-vozes
           path: saida_vozes/*.mp3

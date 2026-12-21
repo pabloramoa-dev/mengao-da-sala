@@ -55,7 +55,7 @@ jobs:
             saida/*.png
             saida/*.jpg
             saida/stories/*.png
-          retention-days: 30
+          retention-days: 3
 
   integracao_leitura:
     runs-on: ubuntu-latest
@@ -100,7 +100,7 @@ jobs:
         with:
           name: diagnostico-pesquisa-editorial
           path: saida/diagnostico_pesquisa.json
-          retention-days: 14
+          retention-days: 3
 
   ia_giro:
     runs-on: ubuntu-latest

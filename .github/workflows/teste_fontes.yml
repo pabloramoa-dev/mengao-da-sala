@@ -18,6 +18,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 3
           name: fontes-teste
           path: data/fontes_teste.json
           if-no-files-found: ignore
