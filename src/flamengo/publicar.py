@@ -76,9 +76,9 @@ def publicar_reel(video_url: str, legenda: str, espera_max: int = 420, meta=None
     meta = meta or {}
     params = {"media_type":"STORIES", "image_url":video_url, "access_token":token} if story else {
         "media_type":"REELS", "video_url":video_url, "caption":legenda,
-        "share_to_feed":"true", "access_token":token}
+        "share_to_feed":"true","is_ai_generated":"true", "access_token":token}
     if image:
-        params = {"image_url":video_url, "caption":legenda, "access_token":token}
+        params = {"image_url":video_url, "caption":legenda, "is_ai_generated":"true", "access_token":token}
     if cover_url and not (image or story):
         params["cover_url"] = cover_url
     cont = _req("POST", f"{base}/{user}/media", params)["id"]
