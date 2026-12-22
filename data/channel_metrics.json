@@ -1472,10 +1472,55 @@
         "comments": 0,
         "shares_per_1000_reached": 0.0
       }
+    },
+    {
+      "media_id": "17924866515464426",
+      "window": "24h",
+      "age_hours": 44.46,
+      "collected_at": "2026-12-22T20:50:42.820846+00:00",
+      "media_type": "VIDEO",
+      "metrics": {
+        "reach": 0,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": null
+      }
+    },
+    {
+      "media_id": "17876774391646058",
+      "window": "72h",
+      "age_hours": 77.08,
+      "collected_at": "2026-12-22T20:50:42.820846+00:00",
+      "media_type": "VIDEO",
+      "metrics": {
+        "reach": 16,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
+    },
+    {
+      "media_id": "18124282666977936",
+      "window": "72h",
+      "age_hours": 92.71,
+      "collected_at": "2026-12-22T20:50:42.820846+00:00",
+      "media_type": "VIDEO",
+      "metrics": {
+        "reach": 112,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
     }
   ],
   "status": "ok",
   "errors": [],
-  "updated_at": "2026-12-21T22:37:18.102442+00:00",
+  "updated_at": "2026-12-22T20:50:42.820846+00:00",
   "account": "mengaodasala"
 }
