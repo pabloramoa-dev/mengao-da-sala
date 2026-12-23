@@ -4362,6 +4362,40 @@
       },
       "container_id": "18141536971786157",
       "media_id": "17924866515464426"
+    },
+    {
+      "chave": "noticia-mengao:2026-12-22:18",
+      "formato": "noticia_mengao",
+      "status": "publicado",
+      "atualizado_em": "2026-12-23T01:02:03.144569+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": 18,
+      "interacao": null,
+      "dia": "2026-12-22",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": null,
+      "duracao_segundos": 24.77,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "noticia": {
+        "titulo": "Supercopa Rei 2027: Flamengo e Palmeiras decidem o primeiro título do ano em Brasília",
+        "links": [
+          "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdXktdjBUejVPeVVINTlIOThzWExlWTVKWUczUE51aHdFdzZNSVpUTzkycFdtVm5HbnFGV3RqekhraE5mMHV3bHVMbE1xaE8tQW1Md093NjZOR1JSVjdOdWpUUVRsOW9kdzBRQ0xZUFctRVBIUGQ0cndBUVc1dVhIcTlKc2ZxUHU1eDZ2QlpXOHg4VFJOR2hwTFRibEhKSFNxSnFWb0Y3RTNSTGU3S1dka08yZHdLMmU4Y1Zoc0IzaGV0akhIRGNtMzlrNWYxVzRiOVJ2dEdBaHPSAecBQVVfeXFMTV9QaVcxYUpqNm1JS3BMeW5YU3VXUDJLUl92Mlc3MFgtZlFVSWI1S2JKU2FuT2VIRTJ3TDJ2UjMzQzNfX0lJcXUxelgwa2pQV05BbjBDVUo4T0JLdnZqbF9VMnlzbENhMGFNQVNqaDAyOTlhSlRyT3ZDdGsyRVdjYVFlYW1SSGZaMUlERXpUcUZxcTFaUFRoX05oV3BhZlhFM1JZUXRtY1pzSDlsdDZFTVYyRkhhR2VYN2VxOGNDS0NOX2h6VXI5TmR2VWk5TXl1dGJnYmpjanhON2dPS01UaUZVTU1ndTQ4?oc=5",
+          "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaVFsM0VmVGJMOW1OamllZFNHMC01NHhQb1NuUTJzRjRIRW5fT2tMejBQMTBzTXlZdmtWaUFrN2R1TDN2clZuLUhmZnVreHdkcTc1YzhyVF9XTzlGNnhBVTlqbm1tZXZPV01XTXlOT1J2VDNMZXVrNEZWc002UE0tZjlNY0hvTXM4dzN3VlJFRnRITHBrV1pZRWJITEdrQVJIbURBZTN5Zzg0QV9EX0t6RUZFY2Y1bmtXc3llemx2Zy1JSjhzT0dKa2I0S3pwbjF4c3dFaDBfV0ZLRXMtTUZRag?oc=5",
+          "https://news.google.com/rss/articles/CBMitgFBVV95cUxQenlBRG5LZHBSQzRvME0xUy1JUlByazhhVWU5RnJ0emc5c3FaWGlKaHVtVDJfUkw2V0c3UEdnNTF4ZWF0bmxEdnRtU193dWhBQ3d3TE0tV3FXZXpwQWc2NkNJSDJJQmVLVzZHSFNyUDU4ZEJ2bUdaeERPdDJPX0hibVFvTk1qNmpZaFozTE9uWmMtZE1tcmhzY0hsWWQwanI3dTdLbElTUEt0RmNZd2JwM1g1RVlWdw?oc=5",
+          "https://news.google.com/rss/articles/CBMivAFBVV95cUxNenRSUG0tNWxORE01cTBKLWVoYVpZWWxfNlFLMjc4bEZnVVlhM29neUtYUnNzUG9LZXlJYjJPaWYyWld0OWRrRnM3Tmxkc28wT0xwaUR5RE13WnNLNzB0ZGZrczJyX0R5N1ZDdVBvOWtXbUJ4aDNHRC11ZzR4NHpGdUk0MVlzT1ltMk9aOTFKWmFoeTUwQmtubzlrTE5HX3ZWSEt4NkZ3X09uUzdmUjlPdHNsY21pVUE1OExkMQ?oc=5",
+          "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGlfLVBRVmsxUFFYZVQ4RkNwVkpqLVp6VVJzdHctUW1CNXpIMEtEbTVEX1BWMmc3bnF3RzdSNkdCZGFBbTdJby1zdzNFUGZpOXpMUlUyRWJDMFJRVjdtUjVpMkVsYlpmQVpYWkExcjVMbmVIRGpGYnBnTDRzbTZmdURqQmNEeWFTa1EwTDVTWHNxbGNXTFg2ZkxfMTdRNU5tamxuVmw5RlBSX0dzM2RmLTQ5ZjlockdHOVZuMEg4MVF1RFk?oc=5",
+          "https://www.lance.com.br/flamengo/flamengo-tera-de-cruzar-o-brasil-antes-de-enfrentar-o-palmeiras-na-supercopa.html"
+        ]
+      },
+      "container_id": "18141956407786157",
+      "media_id": "18094699103259696"
     }
   ]
 }
