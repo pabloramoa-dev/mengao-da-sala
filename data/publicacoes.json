@@ -4396,6 +4396,40 @@
       },
       "container_id": "18141956407786157",
       "media_id": "18094699103259696"
+    },
+    {
+      "chave": "noticia-mengao:2026-12-23:18",
+      "formato": "noticia_mengao",
+      "status": "publicado",
+      "atualizado_em": "2026-12-24T01:09:15.348851+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": 18,
+      "interacao": null,
+      "dia": "2026-12-23",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": null,
+      "duracao_segundos": 26.398,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "noticia": {
+        "titulo": "Com a volta de Rodrigo Caio, Flamengo desenha nova comissão técnica para descentralizar poderes",
+        "links": [
+          "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUy1BeVpvdWZ5Q1FMcEZXT3ZLRFdmYU9jbF9tazlkYWtvRXQtbzYxbGVic21GUkZ6VmM2Vy01OXRsNV94LVBYX2xOR2VhZ21IM2hFbi10T2FEM2t6amVocGxucUdjR3JOQUtuN2ctVGZ6SU1aQTRWM1BpRkVjam5CamFqdFJkbGpoeEQ1TURUXzBpRlBPZjJ3TWxLdFo2OHVjcGZucVlWNldwczFRR0FsMFdZa2MyR1FuVWJON0hLRnN3V1hKZ0VldnJReTlVOHJRQS1XQw?oc=5",
+          "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTDQ1dzdoaWJSVGxfSzVfSXJFdTQwU2Y4bVEzZ0Q5YkZPQ2UyV29qT1d6YkhxdkdBWHBFUzdJNVlKRWhNVThyaHI0dV9wUFFza0gzNnNMTjJWSXN6QkFOMTVscWtMU2I2MnlnX3RpbDloOC1wN3A5b21rejNjUmE4cE12VlRtZ1cyWjRob2xvUkRyWlQzNWY0MmN4eG8yWDBnM25KekNia1hKdDRrcFZaTnJ2ZlYwUXk3VVI0T1c3dEFPbGZjN3FmcjNHX25kaVI5a042MllxRkdCMWNDcWFyeFp4SmZ4Q0hWWGNHcW9JQTBYckxLTnfSAYQCQVVfeXFMTzJVQmRuY0FsWE1HZjBwZzUwM1N4SHUtTnpsRWUzcUZQQXFxa3E4Q3FrSXF0cVhzZlpPbzhHSy1MTzdhcmg4VFdLWGRvNkJBN1UwV1NMel9tQnpkS24yVEJ4WHBJME1PWVNJRHFFVG56ajJhbi1IdGNJa1BkUGxqUVFjSHFJS3RkcUVoV1pWb3M1UzdiMWJyek9DTnF5WEtSR2xNNWxQOUFPY3pfSlhPeDhXZXh4NUc1MlY2UlZmMFg0OHhOekFvU1pjeWR2MnBhLWRXVERhZkdBMDlaTGFPemI3QnhMR3FGTVc4bk92OHRuMFNadXQyTzU1SHpxVHFlREduV2s?oc=5",
+          "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOWxpRUgtZEFGVk5vbElYRnVFOS1WS29nY2hwSldjZkxvVFp5bHVQcU01Zlp3cW5QTXdjUUUtVUlLNFhVX1FOVjVzalNaX3Vra05KSDkyM2dySGl6aDlFcHQxcnVhem12RHRxTjNRUndrblk0eTQtWXBHU3FhNk9nX000Wk1RV0k0?oc=5",
+          "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWjJPS0lZX2JpVUU0dkV4WnRlT1BRcHNSUkF4SXQ4cVI2N3NiT0JQMkhVSUp1aXUzS1FCcGZUZGx4SnVQU0NTTDREME9NdG1FYWJYaVkyZHVsYkZ2bTNFaHRjM0RJVUxUWmlfZ0N6TjQ5dHJDWWJ5U1RCWk1kX3UxR3l6S3ppdzkyU0F4VVBjVl9NblpIdnV2V1dqRDdvWGpveTVMV3JyZTdKLVVma0E?oc=5",
+          "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU5vaHBkbk1yR2g1aUZCc1c1YVRuTDdMZnZPcmpLeUQtbkpkM0xKYmdoX3dDdzA4aWowTTdCTXN6d3VlSHg4ZkhhaGhUblpKVU1FU3g1eUhEbmlhNEZYMk9YTXFUMWhHVC1WNmdEelpHUFg3a2U4cUhTZTN6eGJyNG5oQ1lCZEFZRVhCcHJCUUpyLUZQVEl3N1M1dGRlMW91R1pDXzJmUHZVTDBRTVNDWXhB?oc=5",
+          "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUNkYzJJU1lJYkViS0licUNaa2FNbGwtTVREQkplR3BLbVlXSERoNWViaVdGdVdtWDJENEhnclZNcGt0UFNPN29ZZVR0R1NrTHJOYkxGX29RYmJkTk1hdFNocmRObjc3MHQyYWV5c09aNkhfV2lzNXZ4TE02dVRlTmxsVGxXaGJ0azduMkRRQWxyaGkwY1VTQjJiWnhudzM2NkU4N0dNUXU0YkZqUloydDliZmtKMjjSAbwBQVVfeXFMT2cza0VZdTFMaGJseHhEREh5WExiZVBzaHB6cXZrRHNfbVRBenFmNEVBWTZJR2tMZENON1FqU3Nxc3ZuWk9KOFZrM1ltVlVRNjl0UUpJYnJITU9GeHR6MnhSZU41cXNXTzVDdldKN210c01RQ09NLVloUnpGVHNBM0ZpZllfRWo0QUtBbnJSd0p5bUtILUNFSVd0WktaZURtei1MdVFveldyWmItczgtcFhwMUxLRVBIVDN2UTQ?oc=5"
+        ]
+      },
+      "container_id": "18142155937786157",
+      "media_id": "18106908791424191"
     }
   ]
 }
