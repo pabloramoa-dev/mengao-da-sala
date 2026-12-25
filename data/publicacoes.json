@@ -4430,6 +4430,38 @@
       },
       "container_id": "18142155937786157",
       "media_id": "18106908791424191"
+    },
+    {
+      "chave": "noticia-mengao:2026-12-24:18",
+      "formato": "noticia_mengao",
+      "status": "publicado",
+      "atualizado_em": "2026-12-25T01:04:14.008649+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": 18,
+      "interacao": null,
+      "dia": "2026-12-24",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": null,
+      "duracao_segundos": 27.267,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "noticia": {
+        "titulo": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+        "links": [
+          "https://news.google.com/rss/articles/CBMikAJBVV95cUxPTUhHRFRkQS03VFlPencycUw2blJ3UUFGU2dzTWtpT0JkM0lWRkxvSFpGSmhtUXdJOUR2bjk3OUZybFZvYk5LNzVQcnRHSXNCa3E5NlRZT3piR21ZOTZnQjJMa2IwR1ZNeHNNNXJ2WFBRZ3NCWmplamNfWlhRd0gyamhhSS1HX0xzXzltdk9QaHhTa0MzX3FIZVNEaV92UnkwNDVrZEliRVd4MG1ENGsxZU9FaWp4X0RUQV90QXZQd0kzUUljYkw0WXNIYjlDeEs2cnZNTE04bVdPalZEQzI3WFJac0lnY1RSbnBMZmdKWDRhd3gyc2U5UFUxNHFtcnlJUWNnWU80Tl8zX0NNVmdYVA?oc=5",
+          "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeF9MWnVYOGZOQ1BxRUI5b2p3UkE2M21qSXR1S0ItU2ZUREhSV2tyUTlrcml3NjR4SmFmUTNuR1B1bndQcS1paW11NzN3SEpZampvN2l1Qks3SE56RlIxdGlENnFRNXk4WmlaU2dpVjcwVGk3X0NMbW04eEIyRzAxanhjNXpyTjNsdWdrVlFrVXBuY0FVNERmUG00cTY1RWJnaHA5Z29BVFJPYWdrUUd4STlCOEM?oc=5",
+          "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMVFNMklFdHJYTm9ub2h4bXdfcHR5dllvdy0tbnllQjFFbWJJZG1Sb1M4Z1I4RDZWaDF2UWtyZHhrNU9fR2ZnOW5lVUd0RE02Q1NiN2VLREZ2azFIZ1NYY0FnSFpROTZod0lXbGFWYlBNNzVWVDlfNllTSGVtNHhNX080Y1FfYlpQWFFHSGJjb1lkQVk5YkU0WDJsOHhYZ240c1l0LVktWmpHY2ptbGE0eDlGYV9hZHlyZDdsTEpGcWxqNFFEOEE?oc=5",
+          "https://www.terra.com.br/esportes/flamengo/me-atrapalhando-sampaoli-se-irritou-com-jeito-de-tecnico-de-filipe-luis-no-flamengo-diz-landim,fa0ecc3c36d06645218ec419723762793e911of9.html"
+        ]
+      },
+      "container_id": "18142401985786157",
+      "media_id": "18160060606493883"
     }
   ]
 }
