@@ -4462,6 +4462,39 @@
       },
       "container_id": "18142401985786157",
       "media_id": "18160060606493883"
+    },
+    {
+      "chave": "noticia-mengao:2026-12-25:18",
+      "formato": "noticia_mengao",
+      "status": "publicado",
+      "atualizado_em": "2026-12-26T00:53:18.915912+00:00",
+      "memoria_editorial": [],
+      "analise_palpite": null,
+      "slot": 18,
+      "interacao": null,
+      "dia": "2026-12-25",
+      "palpite": null,
+      "jogo_utc": null,
+      "jogo_id": null,
+      "enquete": null,
+      "semana": null,
+      "coletado_em": null,
+      "duracao_segundos": 25.959,
+      "midia": null,
+      "engajamento": null,
+      "versao_editorial": 5,
+      "noticia": {
+        "titulo": "Flamengo e Palmeiras lideram ranking dos clubes mais valiosos do Brasil em 2026; veja lista",
+        "links": [
+          "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOTlUZWtGYzB1ZjRySDdlNVBsOFN5aEctNXhHRFVLZmJZVU1tQ0ppcnNQaElPbHVKNU90WlNPRDRnSENHQy1teUh2aENIY2lEYk0tTjhybDU2ajBvRFpfTEZBQjBrMWd6a3VLU002SFpMS3pWZjdlWk5CNGpvUUJ3MWdyU0FuZl9KSWhWZEphVWEzVTE1VWRCam03NEEwdnprSzROOGM1ZWhwelNoRjV5eUNaRE9ob2xsclVkRFFTTWdzNk1vN21BZUQySkJFQ094RllYVmpxUHBsYVB5Y05DLWhHbTA?oc=5",
+          "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzZrNjZOQXU1WlhzN1ZXYmtEVkRpWjh5dW9QeVJzbU1xUnNqOC02Q0dzZWtHUjc1dUR4S2NUSGhDRzJkQnhIdTNGVGhZUnJaX2ItMXU5NGZnVm0wcUtuTHRmVTJJTVBrbFpFeTltc3FJOXRKdFY0R0Y1X3lheUVSQ1Z0Qkp2RUVZNnlBemdOUGZsQQ?oc=5",
+          "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHZDckRpMGtfd3A5clJKZGMtT3p5Q3I2X2xlaWdBRVdha2ppLWtBX3dtR3ctZllQZjNNNV9Cczd3MjdmeW5TRkpNV3piUHdOeE9kajl5YkM0bG9ydTU0N0w1OTJDV3JJdlFiZ1hoclNlRUFabDV2bEQxUE16b0Z3Z3lNbXk1VEgtajFWQU9Dd3RtNVVpMHQ2N2xpcFAxaTQzaEVTa2s0SQ?oc=5",
+          "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmlJdFdCRXZJYzZlYy1ZbF9zdEVxU1dHcl93Ry1fSmlDbHpwaE5YZi14S1RuZW9sVEQzSHZfV0VfVncxakwzR25tWWtjekttM0RQR2JJakJiZlhfWTdRMWRyamhwVzFxTUV6OUFwaGoya21fTGRGcmVHVkJ5cElPZEFqaXRNM21lc2ZKR1hFN0dnZFZlWmxCOGVVZ09PekV0RWRJa25hMFJqUQ?oc=5",
+          "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWk9XLXBiWGNlUVNJd0s1V0YyUTJ6NUZ6bDJDaFM4bjNWMmRqMk9mc3lFQTJrbXlkVUx4bzRzUzlQcmQ5bjNxQlJsSU1Uek1zdnU3dE5oeDVDaGN4LVpBVDMzZHVaYm9ZWDNVNVZjbjR6X3NzOHFMWXp4VGk4VE8zSjlSMWxaMTZGR05rWEkxdXA2VDJQVkg3bUI0Szd4a0RrNWJxTl9iME1KY3BBbGNMV0VrbEJ0RUc5dTE0T0otbEVHNEVYeHfSAcsBQVVfeXFMTkVMMUV1Vk90NkVzVlo2U3dWOUZ6eTVfc3hSRjROTDVxMkNxY2tpd1hVeXVna200d3I3dlFxN2RlMHY1ZWc0c1VJT0o1X01uZEQ3NXlwRE41NnN0dnBQZVZseEtPVE9KMG5WOFM4QXZsWWZSOFA2bWxGYk82dUoxeVg2Q0dkd3ZfY2dIYW1nZFlCRFh3V3pQQkdjaENGQTY1V0FyWWYxN3dvRVRqenNnRHhPT0lVYWxFbzJ5QmFaVUVOSFR4RE1QcGdtbjg?oc=5"
+        ]
+      },
+      "container_id": "18142642315786157",
+      "media_id": "17919359646481227"
     }
   ]
 }
